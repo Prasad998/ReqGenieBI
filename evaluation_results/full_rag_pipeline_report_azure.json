@@ -1,0 +1,47 @@
+[
+  {
+    "configuration": "Baseline (128-token, no rerank)",
+    "backend": "chroma",
+    "generation_methods_seen": [
+      "llm"
+    ],
+    "retrieval_recall": 0.1402,
+    "ndcg": 0.0974,
+    "context_relevance": 0.6689,
+    "answer_correctness": 0.1991,
+    "faithfulness": 0.4056,
+    "n_answered_ok": 107,
+    "n_rejected_or_generation_failed": 3,
+    "abstention_recall_on_unanswerable": 0.1
+  },
+  {
+    "configuration": "+ Reranker (128-token, reranked)",
+    "backend": "chroma",
+    "generation_methods_seen": [
+      "llm"
+    ],
+    "retrieval_recall": 0.0888,
+    "ndcg": 0.0629,
+    "context_relevance": 0.6425,
+    "answer_correctness": 0.1933,
+    "faithfulness": 0.3729,
+    "n_answered_ok": 107,
+    "n_rejected_or_generation_failed": 3,
+    "abstention_recall_on_unanswerable": 0.1
+  },
+  {
+    "configuration": "Final (128-token, no rerank -- best on this run)",
+    "backend": "chroma",
+    "generation_methods_seen": [
+      "llm"
+    ],
+    "retrieval_recall": 0.1402,
+    "ndcg": 0.0974,
+    "context_relevance": 0.6689,
+    "answer_correctness": 0.1937,
+    "faithfulness": 0.3885,
+    "n_answered_ok": 107,
+    "n_rejected_or_generation_failed": 3,
+    "abstention_recall_on_unanswerable": 0.1
+  }
+]

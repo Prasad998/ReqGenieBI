@@ -1,0 +1,28 @@
+/* src/css/global.css (append) */
+.page-bg {
+  min-height: 100vh;
+  background: linear-gradient(180deg, #eef6ff 0%, #f8fbff 100%);
+  padding: 18px;
+}
+.outer-wrapper {
+  max-width: 1250px;
+  margin: 12px auto;
+  border-radius: 14px;
+  padding: 10px;
+  background: linear-gradient(90deg,#dbeeff, #a8d4ff 40%, #e9f6ff 100%);
+  box-shadow: 0 6px 12px rgba(5,34,71,0.06);
+}
+.main-card {
+  background: #fff;
+  border-radius: 10px;
+  padding: 6px;
+  border: 1px solid rgba(12,99,255,0.06);
+}
+.generate-btn {
+  background: linear-gradient(180deg,#33a2ff,#0791e6);
+  color: #fff;
+  padding: 12px 28px;
+  border-radius: 28px;
+  font-weight:700;
+  box-shadow: 0 8px 18px rgba(7,145,230,0.15);
+}

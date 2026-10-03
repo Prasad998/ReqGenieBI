@@ -1,0 +1,2112 @@
+[
+  {
+    "question_id": "Q001",
+    "question": "What change-data-capture strategy and load schedule does the DWH use for DIM_WAREHOUSE?",
+    "reference_answer": "FR-064803: The DWH shall load DIM_WAREHOUSE from SAP EWM using a Type 1 change-data strategy (overwrite the existing record with no history retained), refreshed via a hourly micro-batch schedule, to support Cold-Chain Excursion Rate reporting.",
+    "source_documents": [
+      "URS_0648"
+    ],
+    "relevant_chunks": [],
+    "question_type": "simple_factual",
+    "difficulty": "easy",
+    "expected_sources": [
+      "URS_0648"
+    ],
+    "evaluation_criteria": [
+      "Answer must match the specific values (table/system/frequency/rule) stated in the source document."
+    ]
+  },
+  {
+    "question_id": "Q002",
+    "question": "What data type and business rule apply to the field DIM_PRODUCT.COUNTRY?",
+    "reference_answer": "DIM_PRODUCT.COUNTRY is a BOOLEAN field where the value must not be NULL.",
+    "source_documents": [
+      "DD_0275"
+    ],
+    "relevant_chunks": [],
+    "question_type": "simple_factual",
+    "difficulty": "easy",
+    "expected_sources": [
+      "DD_0275"
+    ],
+    "evaluation_criteria": [
+      "Answer must match the specific values (table/system/frequency/rule) stated in the source document."
+    ]
+  },
+  {
+    "question_id": "Q003",
+    "question": "What change-data-capture strategy and load schedule does the DWH use for DIM_REPORTER?",
+    "reference_answer": "FR-039402: The DWH shall load DIM_REPORTER from ArisGlobal LifeSphere using a Type 3 change-data strategy (add a 'previous value' column to retain only the immediately prior value), refreshed via a hourly micro-batch schedule, to support Case Processing Time reporting.",
+    "source_documents": [
+      "URS_0394"
+    ],
+    "relevant_chunks": [],
+    "question_type": "simple_factual",
+    "difficulty": "easy",
+    "expected_sources": [
+      "URS_0394"
+    ],
+    "evaluation_criteria": [
+      "Answer must match the specific values (table/system/frequency/rule) stated in the source document."
+    ]
+  },
+  {
+    "question_id": "Q004",
+    "question": "What data type and business rule apply to the field DIM_PATIENT.AMOUNT?",
+    "reference_answer": "DIM_PATIENT.AMOUNT is a DATE field where the value must match a value in the corresponding dimension table.",
+    "source_documents": [
+      "DD_0457"
+    ],
+    "relevant_chunks": [],
+    "question_type": "simple_factual",
+    "difficulty": "easy",
+    "expected_sources": [
+      "DD_0457"
+    ],
+    "evaluation_criteria": [
+      "Answer must match the specific values (table/system/frequency/rule) stated in the source document."
+    ]
+  },
+  {
+    "question_id": "Q005",
+    "question": "What is the business objective behind the DWH program involving On-Time Delivery Rate?",
+    "reference_answer": "The DWH Cold-Chain Supply Visibility program will improve On-Time Delivery Rate visibility for the SupplyChain business unit by consolidating DIM_DISTRIBUTOR, DIM_DISTRIBUTOR, DIM_WAREHOUSE into the enterprise DWH.",
+    "source_documents": [
+      "BRD_0144"
+    ],
+    "relevant_chunks": [],
+    "question_type": "simple_factual",
+    "difficulty": "easy",
+    "expected_sources": [
+      "BRD_0144"
+    ],
+    "evaluation_criteria": [
+      "Answer must match the specific values (table/system/frequency/rule) stated in the source document."
+    ]
+  },
+  {
+    "question_id": "Q006",
+    "question": "What validation rule applies to the field FACT_YIELD.SITE_ID?",
+    "reference_answer": "Field FACT_YIELD.SITE_ID (TIMESTAMP) must not be NULL.",
+    "source_documents": [
+      "FRS_0590"
+    ],
+    "relevant_chunks": [],
+    "question_type": "simple_factual",
+    "difficulty": "easy",
+    "expected_sources": [
+      "FRS_0590"
+    ],
+    "evaluation_criteria": [
+      "Answer must match the specific values (table/system/frequency/rule) stated in the source document."
+    ]
+  },
+  {
+    "question_id": "Q007",
+    "question": "What data type and business rule apply to the field FACT_COLD_CHAIN_EXCURSION.ID?",
+    "reference_answer": "FACT_COLD_CHAIN_EXCURSION.ID is a DATE field where the value must conform to ISO 8601 date format.",
+    "source_documents": [
+      "DD_0576"
+    ],
+    "relevant_chunks": [],
+    "question_type": "simple_factual",
+    "difficulty": "easy",
+    "expected_sources": [
+      "DD_0576"
+    ],
+    "evaluation_criteria": [
+      "Answer must match the specific values (table/system/frequency/rule) stated in the source document."
+    ]
+  },
+  {
+    "question_id": "Q008",
+    "question": "What validation rule applies to the field DIM_SITE.STATUS?",
+    "reference_answer": "Field DIM_SITE.STATUS (DECIMAL(18,2)) must be unique within the source system.",
+    "source_documents": [
+      "FRS_0467"
+    ],
+    "relevant_chunks": [],
+    "question_type": "simple_factual",
+    "difficulty": "easy",
+    "expected_sources": [
+      "FRS_0467"
+    ],
+    "evaluation_criteria": [
+      "Answer must match the specific values (table/system/frequency/rule) stated in the source document."
+    ]
+  },
+  {
+    "question_id": "Q009",
+    "question": "What data type and business rule apply to the field DIM_PRODUCT.OWNER_ID?",
+    "reference_answer": "DIM_PRODUCT.OWNER_ID is a TIMESTAMP field where the value must be unique within the source system.",
+    "source_documents": [
+      "DD_0008"
+    ],
+    "relevant_chunks": [],
+    "question_type": "simple_factual",
+    "difficulty": "easy",
+    "expected_sources": [
+      "DD_0008"
+    ],
+    "evaluation_criteria": [
+      "Answer must match the specific values (table/system/frequency/rule) stated in the source document."
+    ]
+  },
+  {
+    "question_id": "Q010",
+    "question": "What validation rule applies to the field FACT_SHIPMENT.UPDATED_DATE?",
+    "reference_answer": "Field FACT_SHIPMENT.UPDATED_DATE (BOOLEAN) must be unique within the source system.",
+    "source_documents": [
+      "FRS_0724"
+    ],
+    "relevant_chunks": [],
+    "question_type": "simple_factual",
+    "difficulty": "easy",
+    "expected_sources": [
+      "FRS_0724"
+    ],
+    "evaluation_criteria": [
+      "Answer must match the specific values (table/system/frequency/rule) stated in the source document."
+    ]
+  },
+  {
+    "question_id": "Q011",
+    "question": "What is the business objective behind the DWH program involving CAPA Closure Rate?",
+    "reference_answer": "The DWH Quality Management Analytics program will improve CAPA Closure Rate visibility for the QualityAssurance business unit by consolidating FACT_CAPA, DIM_PRODUCT, DIM_PRODUCT into the enterprise DWH.",
+    "source_documents": [
+      "BRD_0185"
+    ],
+    "relevant_chunks": [],
+    "question_type": "simple_factual",
+    "difficulty": "easy",
+    "expected_sources": [
+      "BRD_0185"
+    ],
+    "evaluation_criteria": [
+      "Answer must match the specific values (table/system/frequency/rule) stated in the source document."
+    ]
+  },
+  {
+    "question_id": "Q012",
+    "question": "What data type and business rule apply to the field DIM_PATIENT.CREATED_DATE?",
+    "reference_answer": "DIM_PATIENT.CREATED_DATE is a VARCHAR(100) field where the value must be greater than zero.",
+    "source_documents": [
+      "DD_0115"
+    ],
+    "relevant_chunks": [],
+    "question_type": "simple_factual",
+    "difficulty": "easy",
+    "expected_sources": [
+      "DD_0115"
+    ],
+    "evaluation_criteria": [
+      "Answer must match the specific values (table/system/frequency/rule) stated in the source document."
+    ]
+  },
+  {
+    "question_id": "Q013",
+    "question": "Describe the data architecture / flow related to process.",
+    "reference_answer": "Process flow diagram for the DWH Manufacturing Quality Analytics load pipeline.",
+    "source_documents": [
+      "IMG_0056"
+    ],
+    "relevant_chunks": [],
+    "question_type": "simple_factual",
+    "difficulty": "easy",
+    "expected_sources": [
+      "IMG_0056"
+    ],
+    "evaluation_criteria": [
+      "Answer must match the specific values (table/system/frequency/rule) stated in the source document."
+    ]
+  },
+  {
+    "question_id": "Q014",
+    "question": "What validation rule applies to the field DIM_WAREHOUSE.OWNER_ID?",
+    "reference_answer": "Field DIM_WAREHOUSE.OWNER_ID (INTEGER) must conform to ISO 8601 date format.",
+    "source_documents": [
+      "FRS_0654"
+    ],
+    "relevant_chunks": [],
+    "question_type": "simple_factual",
+    "difficulty": "easy",
+    "expected_sources": [
+      "FRS_0654"
+    ],
+    "evaluation_criteria": [
+      "Answer must match the specific values (table/system/frequency/rule) stated in the source document."
+    ]
+  },
+  {
+    "question_id": "Q015",
+    "question": "Describe the data architecture / flow related to process.",
+    "reference_answer": "Process flow diagram for the DWH Manufacturing Quality Analytics load pipeline.",
+    "source_documents": [
+      "IMG_0812"
+    ],
+    "relevant_chunks": [],
+    "question_type": "simple_factual",
+    "difficulty": "easy",
+    "expected_sources": [
+      "IMG_0812"
+    ],
+    "evaluation_criteria": [
+      "Answer must match the specific values (table/system/frequency/rule) stated in the source document."
+    ]
+  },
+  {
+    "question_id": "Q016",
+    "question": "What validation rule applies to the field FACT_COLD_CHAIN_EXCURSION.SITE_ID?",
+    "reference_answer": "Field FACT_COLD_CHAIN_EXCURSION.SITE_ID (DECIMAL(18,2)) must not be NULL.",
+    "source_documents": [
+      "FRS_0730"
+    ],
+    "relevant_chunks": [],
+    "question_type": "simple_factual",
+    "difficulty": "easy",
+    "expected_sources": [
+      "FRS_0730"
+    ],
+    "evaluation_criteria": [
+      "Answer must match the specific values (table/system/frequency/rule) stated in the source document."
+    ]
+  },
+  {
+    "question_id": "Q017",
+    "question": "What data type and business rule apply to the field FACT_HEALTH_AUTHORITY_QUERY.OWNER_ID?",
+    "reference_answer": "FACT_HEALTH_AUTHORITY_QUERY.OWNER_ID is a INTEGER field where the value must be greater than zero.",
+    "source_documents": [
+      "DD_0273"
+    ],
+    "relevant_chunks": [],
+    "question_type": "simple_factual",
+    "difficulty": "easy",
+    "expected_sources": [
+      "DD_0273"
+    ],
+    "evaluation_criteria": [
+      "Answer must match the specific values (table/system/frequency/rule) stated in the source document."
+    ]
+  },
+  {
+    "question_id": "Q018",
+    "question": "What is the business objective behind the DWH program involving Out-of-Specification Rate?",
+    "reference_answer": "The DWH Manufacturing Quality Analytics program will improve Out-of-Specification Rate visibility for the Manufacturing business unit by consolidating FACT_BATCH_RECORD, DIM_EQUIPMENT, DIM_BATCH into the enterprise DWH.",
+    "source_documents": [
+      "BRD_0104"
+    ],
+    "relevant_chunks": [],
+    "question_type": "simple_factual",
+    "difficulty": "easy",
+    "expected_sources": [
+      "BRD_0104"
+    ],
+    "evaluation_criteria": [
+      "Answer must match the specific values (table/system/frequency/rule) stated in the source document."
+    ]
+  },
+  {
+    "question_id": "Q019",
+    "question": "Describe the data architecture / flow related to process.",
+    "reference_answer": "Process flow diagram for the DWH Quality Management Analytics load pipeline.",
+    "source_documents": [
+      "IMG_0785"
+    ],
+    "relevant_chunks": [],
+    "question_type": "simple_factual",
+    "difficulty": "easy",
+    "expected_sources": [
+      "IMG_0785"
+    ],
+    "evaluation_criteria": [
+      "Answer must match the specific values (table/system/frequency/rule) stated in the source document."
+    ]
+  },
+  {
+    "question_id": "Q020",
+    "question": "What change-data-capture strategy and load schedule does the DWH use for FACT_CASE_INTAKE?",
+    "reference_answer": "FR-013601: The DWH shall load FACT_CASE_INTAKE from ArisGlobal LifeSphere using a Type 1 change-data strategy (overwrite the existing record with no history retained), refreshed via a near-real-time via cdc (change data capture) schedule, to support Serious Adverse Event Rate reporting.",
+    "source_documents": [
+      "URS_0136"
+    ],
+    "relevant_chunks": [],
+    "question_type": "simple_factual",
+    "difficulty": "easy",
+    "expected_sources": [
+      "URS_0136"
+    ],
+    "evaluation_criteria": [
+      "Answer must match the specific values (table/system/frequency/rule) stated in the source document."
+    ]
+  },
+  {
+    "question_id": "Q021",
+    "question": "What data type and business rule apply to the field DIM_HEALTH_AUTHORITY.SITE_ID?",
+    "reference_answer": "DIM_HEALTH_AUTHORITY.SITE_ID is a VARCHAR(100) field where the value must be greater than zero.",
+    "source_documents": [
+      "DD_0255"
+    ],
+    "relevant_chunks": [],
+    "question_type": "simple_factual",
+    "difficulty": "easy",
+    "expected_sources": [
+      "DD_0255"
+    ],
+    "evaluation_criteria": [
+      "Answer must match the specific values (table/system/frequency/rule) stated in the source document."
+    ]
+  },
+  {
+    "question_id": "Q022",
+    "question": "What validation rule applies to the field FACT_SUBMISSION.SITE_ID?",
+    "reference_answer": "Field FACT_SUBMISSION.SITE_ID (DECIMAL(18,2)) must be greater than zero.",
+    "source_documents": [
+      "FRS_0297"
+    ],
+    "relevant_chunks": [],
+    "question_type": "simple_factual",
+    "difficulty": "easy",
+    "expected_sources": [
+      "FRS_0297"
+    ],
+    "evaluation_criteria": [
+      "Answer must match the specific values (table/system/frequency/rule) stated in the source document."
+    ]
+  },
+  {
+    "question_id": "Q023",
+    "question": "What data type and business rule apply to the field FACT_HEALTH_AUTHORITY_QUERY.CODE?",
+    "reference_answer": "FACT_HEALTH_AUTHORITY_QUERY.CODE is a VARCHAR(255) field where the value must be greater than zero.",
+    "source_documents": [
+      "DD_0417"
+    ],
+    "relevant_chunks": [],
+    "question_type": "simple_factual",
+    "difficulty": "easy",
+    "expected_sources": [
+      "DD_0417"
+    ],
+    "evaluation_criteria": [
+      "Answer must match the specific values (table/system/frequency/rule) stated in the source document."
+    ]
+  },
+  {
+    "question_id": "Q024",
+    "question": "What data type and business rule apply to the field DIM_DISTRIBUTOR.OWNER_ID?",
+    "reference_answer": "DIM_DISTRIBUTOR.OWNER_ID is a VARCHAR(255) field where the value must be unique within the source system.",
+    "source_documents": [
+      "DD_0090"
+    ],
+    "relevant_chunks": [],
+    "question_type": "simple_factual",
+    "difficulty": "easy",
+    "expected_sources": [
+      "DD_0090"
+    ],
+    "evaluation_criteria": [
+      "Answer must match the specific values (table/system/frequency/rule) stated in the source document."
+    ]
+  },
+  {
+    "question_id": "Q025",
+    "question": "What validation rule applies to the field FACT_DEVIATION.AMOUNT?",
+    "reference_answer": "Field FACT_DEVIATION.AMOUNT (INTEGER) must match a value in the corresponding dimension table.",
+    "source_documents": [
+      "FRS_0065"
+    ],
+    "relevant_chunks": [],
+    "question_type": "simple_factual",
+    "difficulty": "easy",
+    "expected_sources": [
+      "FRS_0065"
+    ],
+    "evaluation_criteria": [
+      "Answer must match the specific values (table/system/frequency/rule) stated in the source document."
+    ]
+  },
+  {
+    "question_id": "Q026",
+    "question": "Describe the data architecture / flow related to FACT_SHIPMENT.",
+    "reference_answer": "Controlant Cold-Chain Monitoring -> STG_CONTROLANT_SHIPMENT (staging) -> FACT_SHIPMENT (DWH presentation layer), orchestrated as a single DAG.",
+    "source_documents": [
+      "TECH_0036"
+    ],
+    "relevant_chunks": [],
+    "question_type": "simple_factual",
+    "difficulty": "easy",
+    "expected_sources": [
+      "TECH_0036"
+    ],
+    "evaluation_criteria": [
+      "Answer must match the specific values (table/system/frequency/rule) stated in the source document."
+    ]
+  },
+  {
+    "question_id": "Q027",
+    "question": "How is the KPI Deviation Recurrence Rate defined and calculated?",
+    "reference_answer": "Deviation Recurrence Rate is defined as SUM(FACT_CAPA.AMOUNT) grouped by DIM_PRODUCT, owned by the Validation Engineer, refreshed nightly batch (02:00 utc).",
+    "source_documents": [
+      "KPI_0365"
+    ],
+    "relevant_chunks": [],
+    "question_type": "simple_factual",
+    "difficulty": "easy",
+    "expected_sources": [
+      "KPI_0365"
+    ],
+    "evaluation_criteria": [
+      "Answer must match the specific values (table/system/frequency/rule) stated in the source document."
+    ]
+  },
+  {
+    "question_id": "Q028",
+    "question": "What change-data-capture strategy and load schedule does the DWH use for FACT_SUBMISSION?",
+    "reference_answer": "FR-039304: The DWH shall load FACT_SUBMISSION from SAP DMS using a Type 2 change-data strategy (insert a new row with a new surrogate key and effective/expiry dates to preserve full history), refreshed via a near-real-time via cdc (change data capture) schedule, to support Submission Cycle Time reporting.",
+    "source_documents": [
+      "URS_0393"
+    ],
+    "relevant_chunks": [],
+    "question_type": "simple_factual",
+    "difficulty": "easy",
+    "expected_sources": [
+      "URS_0393"
+    ],
+    "evaluation_criteria": [
+      "Answer must match the specific values (table/system/frequency/rule) stated in the source document."
+    ]
+  },
+  {
+    "question_id": "Q029",
+    "question": "What validation rule applies to the field DIM_EQUIPMENT.COUNTRY?",
+    "reference_answer": "Field DIM_EQUIPMENT.COUNTRY (VARCHAR(100)) must be unique within the source system.",
+    "source_documents": [
+      "FRS_0320"
+    ],
+    "relevant_chunks": [],
+    "question_type": "simple_factual",
+    "difficulty": "easy",
+    "expected_sources": [
+      "FRS_0320"
+    ],
+    "evaluation_criteria": [
+      "Answer must match the specific values (table/system/frequency/rule) stated in the source document."
+    ]
+  },
+  {
+    "question_id": "Q030",
+    "question": "What data type and business rule apply to the field DIM_SITE.AMOUNT?",
+    "reference_answer": "DIM_SITE.AMOUNT is a BOOLEAN field where the value must not be NULL.",
+    "source_documents": [
+      "DD_0103"
+    ],
+    "relevant_chunks": [],
+    "question_type": "simple_factual",
+    "difficulty": "easy",
+    "expected_sources": [
+      "DD_0103"
+    ],
+    "evaluation_criteria": [
+      "Answer must match the specific values (table/system/frequency/rule) stated in the source document."
+    ]
+  },
+  {
+    "question_id": "Q031",
+    "question": "Combining the requirement and downstream documentation for DIM_PRODUCT.SITE_ID, what does the corpus say about it end-to-end?",
+    "reference_answer": "Field DIM_PRODUCT.SITE_ID (INTEGER) must be unique within the source system. | Field DIM_PRODUCT.SITE_ID (INTEGER) must match a value in the corresponding dimension table.",
+    "source_documents": [
+      "FRS_0177",
+      "FRS_0273"
+    ],
+    "relevant_chunks": [],
+    "question_type": "multi_document",
+    "difficulty": "hard",
+    "expected_sources": [
+      "FRS_0177",
+      "FRS_0273"
+    ],
+    "evaluation_criteria": [
+      "Answer must synthesize information present in BOTH cited documents, not just one."
+    ]
+  },
+  {
+    "question_id": "Q032",
+    "question": "Combining the requirement and downstream documentation for DIM_DRUG_PRODUCT.OWNER_ID, what does the corpus say about it end-to-end?",
+    "reference_answer": "Field DIM_DRUG_PRODUCT.OWNER_ID (TIMESTAMP) must be greater than zero. | DIM_DRUG_PRODUCT.OWNER_ID is a TIMESTAMP field where the value must match a value in the corresponding dimension table.",
+    "source_documents": [
+      "FRS_0406",
+      "DD_0340"
+    ],
+    "relevant_chunks": [],
+    "question_type": "multi_document",
+    "difficulty": "hard",
+    "expected_sources": [
+      "FRS_0406",
+      "DD_0340"
+    ],
+    "evaluation_criteria": [
+      "Answer must synthesize information present in BOTH cited documents, not just one."
+    ]
+  },
+  {
+    "question_id": "Q033",
+    "question": "Combining the requirement and downstream documentation for FACT_COLD_CHAIN_EXCURSION.STATUS, what does the corpus say about it end-to-end?",
+    "reference_answer": "FACT_COLD_CHAIN_EXCURSION.STATUS is a VARCHAR(100) field where the value must match a value in the corresponding dimension table. | Field FACT_COLD_CHAIN_EXCURSION.STATUS (BOOLEAN) must not be NULL.",
+    "source_documents": [
+      "DD_0150",
+      "FRS_0546"
+    ],
+    "relevant_chunks": [],
+    "question_type": "multi_document",
+    "difficulty": "hard",
+    "expected_sources": [
+      "DD_0150",
+      "FRS_0546"
+    ],
+    "evaluation_criteria": [
+      "Answer must synthesize information present in BOTH cited documents, not just one."
+    ]
+  },
+  {
+    "question_id": "Q034",
+    "question": "Combining the requirement and downstream documentation for DIM_REPORTER.SITE_ID, what does the corpus say about it end-to-end?",
+    "reference_answer": "Field DIM_REPORTER.SITE_ID (INTEGER) must be greater than zero. | Field DIM_REPORTER.SITE_ID (VARCHAR(100)) must match a value in the corresponding dimension table.",
+    "source_documents": [
+      "FRS_0758",
+      "FRS_0202"
+    ],
+    "relevant_chunks": [],
+    "question_type": "multi_document",
+    "difficulty": "hard",
+    "expected_sources": [
+      "FRS_0758",
+      "FRS_0202"
+    ],
+    "evaluation_criteria": [
+      "Answer must synthesize information present in BOTH cited documents, not just one."
+    ]
+  },
+  {
+    "question_id": "Q035",
+    "question": "Combining the requirement and downstream documentation for DIM_PRODUCT.CODE, what does the corpus say about it end-to-end?",
+    "reference_answer": "Field DIM_PRODUCT.CODE (TIMESTAMP) must fall within a predefined reference list. | DIM_PRODUCT.CODE is a INTEGER field where the value must be greater than zero.",
+    "source_documents": [
+      "FRS_0705",
+      "DD_0503"
+    ],
+    "relevant_chunks": [],
+    "question_type": "multi_document",
+    "difficulty": "hard",
+    "expected_sources": [
+      "FRS_0705",
+      "DD_0503"
+    ],
+    "evaluation_criteria": [
+      "Answer must synthesize information present in BOTH cited documents, not just one."
+    ]
+  },
+  {
+    "question_id": "Q036",
+    "question": "Combining the requirement and downstream documentation for FACT_COLD_CHAIN_EXCURSION.COUNTRY, what does the corpus say about it end-to-end?",
+    "reference_answer": "FACT_COLD_CHAIN_EXCURSION.COUNTRY is a DECIMAL(18,2) field where the value must be unique within the source system. | Field FACT_COLD_CHAIN_EXCURSION.COUNTRY (VARCHAR(255)) must match a value in the corresponding dimension table.",
+    "source_documents": [
+      "DD_0576",
+      "FRS_0210"
+    ],
+    "relevant_chunks": [],
+    "question_type": "multi_document",
+    "difficulty": "hard",
+    "expected_sources": [
+      "DD_0576",
+      "FRS_0210"
+    ],
+    "evaluation_criteria": [
+      "Answer must synthesize information present in BOTH cited documents, not just one."
+    ]
+  },
+  {
+    "question_id": "Q037",
+    "question": "Combining the requirement and downstream documentation for FACT_DEVIATION.AMOUNT, what does the corpus say about it end-to-end?",
+    "reference_answer": "Field FACT_DEVIATION.AMOUNT (INTEGER) must be unique within the source system. | FACT_DEVIATION.AMOUNT is a BOOLEAN field where the value must be unique within the source system.",
+    "source_documents": [
+      "FRS_0485",
+      "DD_0011"
+    ],
+    "relevant_chunks": [],
+    "question_type": "multi_document",
+    "difficulty": "hard",
+    "expected_sources": [
+      "FRS_0485",
+      "DD_0011"
+    ],
+    "evaluation_criteria": [
+      "Answer must synthesize information present in BOTH cited documents, not just one."
+    ]
+  },
+  {
+    "question_id": "Q038",
+    "question": "Combining the requirement and downstream documentation for FACT_YIELD.CREATED_DATE, what does the corpus say about it end-to-end?",
+    "reference_answer": "Field FACT_YIELD.CREATED_DATE (BOOLEAN) must fall within a predefined reference list. | FACT_YIELD.CREATED_DATE is a TIMESTAMP field where the value must fall within a predefined reference list.",
+    "source_documents": [
+      "FRS_0470",
+      "DD_0344"
+    ],
+    "relevant_chunks": [],
+    "question_type": "multi_document",
+    "difficulty": "hard",
+    "expected_sources": [
+      "FRS_0470",
+      "DD_0344"
+    ],
+    "evaluation_criteria": [
+      "Answer must synthesize information present in BOTH cited documents, not just one."
+    ]
+  },
+  {
+    "question_id": "Q039",
+    "question": "Combining the requirement and downstream documentation for FACT_SUBMISSION.CODE, what does the corpus say about it end-to-end?",
+    "reference_answer": "FACT_SUBMISSION.CODE is a DECIMAL(18,2) field where the value must match a value in the corresponding dimension table. | FACT_SUBMISSION.CODE is a BOOLEAN field where the value must be greater than zero.",
+    "source_documents": [
+      "DD_0237",
+      "DD_0021"
+    ],
+    "relevant_chunks": [],
+    "question_type": "multi_document",
+    "difficulty": "hard",
+    "expected_sources": [
+      "DD_0237",
+      "DD_0021"
+    ],
+    "evaluation_criteria": [
+      "Answer must synthesize information present in BOTH cited documents, not just one."
+    ]
+  },
+  {
+    "question_id": "Q040",
+    "question": "Combining the requirement and downstream documentation for FACT_HEALTH_AUTHORITY_QUERY, what does the corpus say about it end-to-end?",
+    "reference_answer": "SAP DMS -> STG_SAP_HEALTH_AUTHORITY_QUERY (staging) -> FACT_HEALTH_AUTHORITY_QUERY (DWH presentation layer), orchestrated as a single DAG. | FR-029101: The DWH shall load FACT_HEALTH_AUTHORITY_QUERY from SAP DMS using a Type 3 change-data strategy (add a 'previous value' column to retain only the immediately prior value), refreshed via a nightly batch (02:00 utc) schedule, to support Health Authority Approval Rate reporting.",
+    "source_documents": [
+      "TECH_0075",
+      "URS_0291"
+    ],
+    "relevant_chunks": [],
+    "question_type": "multi_document",
+    "difficulty": "hard",
+    "expected_sources": [
+      "TECH_0075",
+      "URS_0291"
+    ],
+    "evaluation_criteria": [
+      "Answer must synthesize information present in BOTH cited documents, not just one."
+    ]
+  },
+  {
+    "question_id": "Q041",
+    "question": "Combining the requirement and downstream documentation for DIM_EQUIPMENT.ID, what does the corpus say about it end-to-end?",
+    "reference_answer": "Field DIM_EQUIPMENT.ID (TIMESTAMP) must be greater than zero. | DIM_EQUIPMENT.ID is a TIMESTAMP field where the value must conform to ISO 8601 date format.",
+    "source_documents": [
+      "FRS_0482",
+      "DD_0182"
+    ],
+    "relevant_chunks": [],
+    "question_type": "multi_document",
+    "difficulty": "hard",
+    "expected_sources": [
+      "FRS_0482",
+      "DD_0182"
+    ],
+    "evaluation_criteria": [
+      "Answer must synthesize information present in BOTH cited documents, not just one."
+    ]
+  },
+  {
+    "question_id": "Q042",
+    "question": "Combining the requirement and downstream documentation for FACT_ADVERSE_EVENT.AMOUNT, what does the corpus say about it end-to-end?",
+    "reference_answer": "FACT_ADVERSE_EVENT.AMOUNT is a VARCHAR(100) field where the value must not be NULL. | FACT_ADVERSE_EVENT.AMOUNT is a TIMESTAMP field where the value must be greater than zero.",
+    "source_documents": [
+      "DD_0106",
+      "DD_0034"
+    ],
+    "relevant_chunks": [],
+    "question_type": "multi_document",
+    "difficulty": "hard",
+    "expected_sources": [
+      "DD_0106",
+      "DD_0034"
+    ],
+    "evaluation_criteria": [
+      "Answer must synthesize information present in BOTH cited documents, not just one."
+    ]
+  },
+  {
+    "question_id": "Q043",
+    "question": "Combining the requirement and downstream documentation for DIM_REPORTER.ID, what does the corpus say about it end-to-end?",
+    "reference_answer": "DIM_REPORTER.ID is a TIMESTAMP field where the value must fall within a predefined reference list. | DIM_REPORTER.ID is a VARCHAR(100) field where the value must fall within a predefined reference list.",
+    "source_documents": [
+      "DD_0172",
+      "DD_0466"
+    ],
+    "relevant_chunks": [],
+    "question_type": "multi_document",
+    "difficulty": "hard",
+    "expected_sources": [
+      "DD_0172",
+      "DD_0466"
+    ],
+    "evaluation_criteria": [
+      "Answer must synthesize information present in BOTH cited documents, not just one."
+    ]
+  },
+  {
+    "question_id": "Q044",
+    "question": "Combining the requirement and downstream documentation for FACT_DEVIATION, what does the corpus say about it end-to-end?",
+    "reference_answer": "FR-060501: The DWH shall load FACT_DEVIATION from SAP QM using a Type 1 change-data strategy (overwrite the existing record with no history retained), refreshed via a near-real-time via cdc (change data capture) schedule, to support Deviation Recurrence Rate reporting. | FR-009501: The DWH shall load FACT_DEVIATION from TrackWise QMS using a Type 1 change-data strategy (overwrite the existing record with no history retained), refreshed via a weekly full refresh (sunday 01:00 utc) schedule, to support CAPA Closure Rate reporting.",
+    "source_documents": [
+      "URS_0605",
+      "URS_0095"
+    ],
+    "relevant_chunks": [],
+    "question_type": "multi_document",
+    "difficulty": "hard",
+    "expected_sources": [
+      "URS_0605",
+      "URS_0095"
+    ],
+    "evaluation_criteria": [
+      "Answer must synthesize information present in BOTH cited documents, not just one."
+    ]
+  },
+  {
+    "question_id": "Q045",
+    "question": "Combining the requirement and downstream documentation for DIM_PATIENT.OWNER_ID, what does the corpus say about it end-to-end?",
+    "reference_answer": "Field DIM_PATIENT.OWNER_ID (VARCHAR(255)) must conform to ISO 8601 date format. | DIM_PATIENT.OWNER_ID is a VARCHAR(255) field where the value must match a value in the corresponding dimension table.",
+    "source_documents": [
+      "FRS_0463",
+      "DD_0079"
+    ],
+    "relevant_chunks": [],
+    "question_type": "multi_document",
+    "difficulty": "hard",
+    "expected_sources": [
+      "FRS_0463",
+      "DD_0079"
+    ],
+    "evaluation_criteria": [
+      "Answer must synthesize information present in BOTH cited documents, not just one."
+    ]
+  },
+  {
+    "question_id": "Q046",
+    "question": "Combining the requirement and downstream documentation for FACT_SHIPMENT.STATUS, what does the corpus say about it end-to-end?",
+    "reference_answer": "Field FACT_SHIPMENT.STATUS (BOOLEAN) must be unique within the source system. | FACT_SHIPMENT.STATUS is a VARCHAR(255) field where the value must not be NULL.",
+    "source_documents": [
+      "FRS_0204",
+      "DD_0066"
+    ],
+    "relevant_chunks": [],
+    "question_type": "multi_document",
+    "difficulty": "hard",
+    "expected_sources": [
+      "FRS_0204",
+      "DD_0066"
+    ],
+    "evaluation_criteria": [
+      "Answer must synthesize information present in BOTH cited documents, not just one."
+    ]
+  },
+  {
+    "question_id": "Q047",
+    "question": "Combining the requirement and downstream documentation for DIM_HEALTH_AUTHORITY.AMOUNT, what does the corpus say about it end-to-end?",
+    "reference_answer": "DIM_HEALTH_AUTHORITY.AMOUNT is a DECIMAL(18,2) field where the value must match a value in the corresponding dimension table. | DIM_HEALTH_AUTHORITY.AMOUNT is a DATE field where the value must be greater than zero.",
+    "source_documents": [
+      "DD_0351",
+      "DD_0531"
+    ],
+    "relevant_chunks": [],
+    "question_type": "multi_document",
+    "difficulty": "hard",
+    "expected_sources": [
+      "DD_0351",
+      "DD_0531"
+    ],
+    "evaluation_criteria": [
+      "Answer must synthesize information present in BOTH cited documents, not just one."
+    ]
+  },
+  {
+    "question_id": "Q048",
+    "question": "Combining the requirement and downstream documentation for DIM_SITE.UPDATED_DATE, what does the corpus say about it end-to-end?",
+    "reference_answer": "DIM_SITE.UPDATED_DATE is a VARCHAR(255) field where the value must be greater than zero. | DIM_SITE.UPDATED_DATE is a INTEGER field where the value must match a value in the corresponding dimension table.",
+    "source_documents": [
+      "DD_0001",
+      "DD_0205"
+    ],
+    "relevant_chunks": [],
+    "question_type": "multi_document",
+    "difficulty": "hard",
+    "expected_sources": [
+      "DD_0001",
+      "DD_0205"
+    ],
+    "evaluation_criteria": [
+      "Answer must synthesize information present in BOTH cited documents, not just one."
+    ]
+  },
+  {
+    "question_id": "Q049",
+    "question": "Combining the requirement and downstream documentation for DIM_PATIENT.ID, what does the corpus say about it end-to-end?",
+    "reference_answer": "DIM_PATIENT.ID is a INTEGER field where the value must be greater than zero. | DIM_PATIENT.ID is a DATE field where the value must not be NULL.",
+    "source_documents": [
+      "DD_0229",
+      "DD_0169"
+    ],
+    "relevant_chunks": [],
+    "question_type": "multi_document",
+    "difficulty": "hard",
+    "expected_sources": [
+      "DD_0229",
+      "DD_0169"
+    ],
+    "evaluation_criteria": [
+      "Answer must synthesize information present in BOTH cited documents, not just one."
+    ]
+  },
+  {
+    "question_id": "Q050",
+    "question": "Combining the requirement and downstream documentation for DIM_PRODUCT.OWNER_ID, what does the corpus say about it end-to-end?",
+    "reference_answer": "DIM_PRODUCT.OWNER_ID is a INTEGER field where the value must be unique within the source system. | DIM_PRODUCT.OWNER_ID is a VARCHAR(100) field where the value must match a value in the corresponding dimension table.",
+    "source_documents": [
+      "DD_0230",
+      "DD_0314"
+    ],
+    "relevant_chunks": [],
+    "question_type": "multi_document",
+    "difficulty": "hard",
+    "expected_sources": [
+      "DD_0230",
+      "DD_0314"
+    ],
+    "evaluation_criteria": [
+      "Answer must synthesize information present in BOTH cited documents, not just one."
+    ]
+  },
+  {
+    "question_id": "Q051",
+    "question": "Combining the requirement and downstream documentation for DIM_PATIENT.STATUS, what does the corpus say about it end-to-end?",
+    "reference_answer": "DIM_PATIENT.STATUS is a VARCHAR(100) field where the value must match a value in the corresponding dimension table. | DIM_PATIENT.STATUS is a TIMESTAMP field where the value must match a value in the corresponding dimension table.",
+    "source_documents": [
+      "DD_0424",
+      "DD_0430"
+    ],
+    "relevant_chunks": [],
+    "question_type": "multi_document",
+    "difficulty": "hard",
+    "expected_sources": [
+      "DD_0424",
+      "DD_0430"
+    ],
+    "evaluation_criteria": [
+      "Answer must synthesize information present in BOTH cited documents, not just one."
+    ]
+  },
+  {
+    "question_id": "Q052",
+    "question": "Combining the requirement and downstream documentation for FACT_YIELD.CODE, what does the corpus say about it end-to-end?",
+    "reference_answer": "FACT_YIELD.CODE is a TIMESTAMP field where the value must match a value in the corresponding dimension table. | FACT_YIELD.CODE is a TIMESTAMP field where the value must match a value in the corresponding dimension table.",
+    "source_documents": [
+      "DD_0368",
+      "DD_0140"
+    ],
+    "relevant_chunks": [],
+    "question_type": "multi_document",
+    "difficulty": "hard",
+    "expected_sources": [
+      "DD_0368",
+      "DD_0140"
+    ],
+    "evaluation_criteria": [
+      "Answer must synthesize information present in BOTH cited documents, not just one."
+    ]
+  },
+  {
+    "question_id": "Q053",
+    "question": "Combining the requirement and downstream documentation for DIM_SITE.ID, what does the corpus say about it end-to-end?",
+    "reference_answer": "DIM_SITE.ID is a INTEGER field where the value must conform to ISO 8601 date format. | Field DIM_SITE.ID (DECIMAL(18,2)) must be unique within the source system.",
+    "source_documents": [
+      "DD_0463",
+      "FRS_0481"
+    ],
+    "relevant_chunks": [],
+    "question_type": "multi_document",
+    "difficulty": "hard",
+    "expected_sources": [
+      "DD_0463",
+      "FRS_0481"
+    ],
+    "evaluation_criteria": [
+      "Answer must synthesize information present in BOTH cited documents, not just one."
+    ]
+  },
+  {
+    "question_id": "Q054",
+    "question": "Combining the requirement and downstream documentation for FACT_BATCH_RECORD.CREATED_DATE, what does the corpus say about it end-to-end?",
+    "reference_answer": "Field FACT_BATCH_RECORD.CREATED_DATE (DECIMAL(18,2)) must conform to ISO 8601 date format. | FACT_BATCH_RECORD.CREATED_DATE is a VARCHAR(255) field where the value must fall within a predefined reference list.",
+    "source_documents": [
+      "FRS_0662",
+      "DD_0554"
+    ],
+    "relevant_chunks": [],
+    "question_type": "multi_document",
+    "difficulty": "hard",
+    "expected_sources": [
+      "FRS_0662",
+      "DD_0554"
+    ],
+    "evaluation_criteria": [
+      "Answer must synthesize information present in BOTH cited documents, not just one."
+    ]
+  },
+  {
+    "question_id": "Q055",
+    "question": "Combining the requirement and downstream documentation for FACT_COLD_CHAIN_EXCURSION.CODE, what does the corpus say about it end-to-end?",
+    "reference_answer": "FACT_COLD_CHAIN_EXCURSION.CODE is a BOOLEAN field where the value must conform to ISO 8601 date format. | Field FACT_COLD_CHAIN_EXCURSION.CODE (TIMESTAMP) must not be NULL.",
+    "source_documents": [
+      "DD_0474",
+      "FRS_0594"
+    ],
+    "relevant_chunks": [],
+    "question_type": "multi_document",
+    "difficulty": "hard",
+    "expected_sources": [
+      "DD_0474",
+      "FRS_0594"
+    ],
+    "evaluation_criteria": [
+      "Answer must synthesize information present in BOTH cited documents, not just one."
+    ]
+  },
+  {
+    "question_id": "Q056",
+    "question": "Why does FRS_0203 (FRS) exist relative to URS_0203, and what specifically does it add?",
+    "reference_answer": "FRS_0203 elaborates URS_0203. URS_0203 states: \"FR-020301: The DWH shall load DIM_SITE from TrackWise QMS using a Type 2 change-data strategy (insert a new row with a new surrogate key and effective/expiry dates to preserve full history), refreshed via a weekly full refresh (sunday 01:00 utc) schedule, to support Deviation Recurrence Rate reporting.\". FRS_0203 adds: \"Field DIM_SITE.STATUS (DECIMAL(18,2)) must not be NULL.\".",
+    "source_documents": [
+      "URS_0203",
+      "FRS_0203"
+    ],
+    "relevant_chunks": [],
+    "question_type": "reasoning",
+    "difficulty": "hard",
+    "expected_sources": [
+      "URS_0203",
+      "FRS_0203"
+    ],
+    "evaluation_criteria": [
+      "Answer must explain the relationship type and reference both documents' actual content."
+    ]
+  },
+  {
+    "question_id": "Q057",
+    "question": "Why does URS_0063 (URS) exist relative to BRD_0417, and what specifically does it add?",
+    "reference_answer": "URS_0063 references BRD_0417. BRD_0417 states: \"The DWH Regulatory Submissions Tracking program will improve Submission Cycle Time visibility for the RegulatoryAffairs business unit by consolidating FACT_HEALTH_AUTHORITY_QUERY, FACT_HEALTH_AUTHORITY_QUERY, FACT_SUBMISSION into the enterprise DWH.\". URS_0063 adds: \"FR-006301: The DWH shall load FACT_SUBMISSION from SAP DMS using a Type 3 change-data strategy (add a 'previous value' column to retain only the immediately prior value), refreshed via a hourly micro-batch schedule, to support Submission Cycle Time reporting.\".",
+    "source_documents": [
+      "BRD_0417",
+      "URS_0063"
+    ],
+    "relevant_chunks": [],
+    "question_type": "reasoning",
+    "difficulty": "hard",
+    "expected_sources": [
+      "BRD_0417",
+      "URS_0063"
+    ],
+    "evaluation_criteria": [
+      "Answer must explain the relationship type and reference both documents' actual content."
+    ]
+  },
+  {
+    "question_id": "Q058",
+    "question": "Why does SOP_0040 (SOP) exist relative to FRS_0040, and what specifically does it add?",
+    "reference_answer": "SOP_0040 operationalizes FRS_0040. FRS_0040 states: \"Field FACT_ADVERSE_EVENT.OWNER_ID (VARCHAR(100)) must conform to ISO 8601 date format.\". SOP_0040 adds: \"The FACT_ADVERSE_EVENT load runs on a nightly batch (02:00 utc) schedule and must be monitored by the on-call Data Engineer.\".",
+    "source_documents": [
+      "FRS_0040",
+      "SOP_0040"
+    ],
+    "relevant_chunks": [],
+    "question_type": "reasoning",
+    "difficulty": "hard",
+    "expected_sources": [
+      "FRS_0040",
+      "SOP_0040"
+    ],
+    "evaluation_criteria": [
+      "Answer must explain the relationship type and reference both documents' actual content."
+    ]
+  },
+  {
+    "question_id": "Q059",
+    "question": "Why does DD_0186 (DataDictionary) exist relative to IMG_0072, and what specifically does it add?",
+    "reference_answer": "DD_0186 illustrates IMG_0072. IMG_0072 states: \"Architecture diagram: Controlant Cold-Chain Monitoring -> Staging -> FACT_SHIPMENT for DWH Cold-Chain Supply Visibility.\". DD_0186 adds: \"DIM_DISTRIBUTOR.ID is a BOOLEAN field where the value must match a value in the corresponding dimension table.\".",
+    "source_documents": [
+      "IMG_0072",
+      "DD_0186"
+    ],
+    "relevant_chunks": [],
+    "question_type": "reasoning",
+    "difficulty": "hard",
+    "expected_sources": [
+      "IMG_0072",
+      "DD_0186"
+    ],
+    "evaluation_criteria": [
+      "Answer must explain the relationship type and reference both documents' actual content."
+    ]
+  },
+  {
+    "question_id": "Q060",
+    "question": "Why does FRS_0091 (FRS) exist relative to TECH_0349, and what specifically does it add?",
+    "reference_answer": "FRS_0091 implements TECH_0349. TECH_0349 states: \"Medidata Rave EDC -> STG_MEDIDATA_PROTOCOL_DEVIATION (staging) -> FACT_PROTOCOL_DEVIATION (DWH presentation layer), orchestrated as a single DAG.\". FRS_0091 adds: \"Field FACT_PROTOCOL_DEVIATION.CODE (DATE) must conform to ISO 8601 date format.\".",
+    "source_documents": [
+      "TECH_0349",
+      "FRS_0091"
+    ],
+    "relevant_chunks": [],
+    "question_type": "reasoning",
+    "difficulty": "hard",
+    "expected_sources": [
+      "TECH_0349",
+      "FRS_0091"
+    ],
+    "evaluation_criteria": [
+      "Answer must explain the relationship type and reference both documents' actual content."
+    ]
+  },
+  {
+    "question_id": "Q061",
+    "question": "Why does URS_0440 (URS) exist relative to BRD_0032, and what specifically does it add?",
+    "reference_answer": "URS_0440 references BRD_0032. BRD_0032 states: \"The DWH Manufacturing Quality Analytics program will improve Batch Release Cycle Time visibility for the Manufacturing business unit by consolidating FACT_YIELD, DIM_PRODUCT, FACT_BATCH_RECORD into the enterprise DWH.\". URS_0440 adds: \"FR-044001: The DWH shall load DIM_PRODUCT from SAP QM using a Type 3 change-data strategy (add a 'previous value' column to retain only the immediately prior value), refreshed via a nightly batch (02:00 utc) schedule, to support Out-of-Specification Rate reporting.\".",
+    "source_documents": [
+      "BRD_0032",
+      "URS_0440"
+    ],
+    "relevant_chunks": [],
+    "question_type": "reasoning",
+    "difficulty": "hard",
+    "expected_sources": [
+      "BRD_0032",
+      "URS_0440"
+    ],
+    "evaluation_criteria": [
+      "Answer must explain the relationship type and reference both documents' actual content."
+    ]
+  },
+  {
+    "question_id": "Q062",
+    "question": "Why does DD_0300 (DataDictionary) exist relative to FRS_0024, and what specifically does it add?",
+    "reference_answer": "DD_0300 documents_fields_of FRS_0024. FRS_0024 states: \"Field FACT_SHIPMENT.OWNER_ID (VARCHAR(100)) must match a value in the corresponding dimension table.\". DD_0300 adds: \"FACT_SHIPMENT.ID is a TIMESTAMP field where the value must conform to ISO 8601 date format.\".",
+    "source_documents": [
+      "FRS_0024",
+      "DD_0300"
+    ],
+    "relevant_chunks": [],
+    "question_type": "reasoning",
+    "difficulty": "hard",
+    "expected_sources": [
+      "FRS_0024",
+      "DD_0300"
+    ],
+    "evaluation_criteria": [
+      "Answer must explain the relationship type and reference both documents' actual content."
+    ]
+  },
+  {
+    "question_id": "Q063",
+    "question": "Why does FRS_0015 (FRS) exist relative to TECH_0195, and what specifically does it add?",
+    "reference_answer": "FRS_0015 implements TECH_0195. TECH_0195 states: \"SAP DMS -> STG_SAP_SUBMISSION (staging) -> FACT_SUBMISSION (DWH presentation layer), orchestrated as a single DAG.\". FRS_0015 adds: \"Field FACT_SUBMISSION.CREATED_DATE (TIMESTAMP) must fall within a predefined reference list.\".",
+    "source_documents": [
+      "TECH_0195",
+      "FRS_0015"
+    ],
+    "relevant_chunks": [],
+    "question_type": "reasoning",
+    "difficulty": "hard",
+    "expected_sources": [
+      "TECH_0195",
+      "FRS_0015"
+    ],
+    "evaluation_criteria": [
+      "Answer must explain the relationship type and reference both documents' actual content."
+    ]
+  },
+  {
+    "question_id": "Q064",
+    "question": "Why does BRD_0009 (BRD) exist relative to KPI_0003, and what specifically does it add?",
+    "reference_answer": "BRD_0009 quantifies KPI_0003. KPI_0003 states: \"Health Authority Approval Rate is defined as SUM(FACT_SUBMISSION.AMOUNT) grouped by DIM_PRODUCT, owned by the QA Specialist, refreshed near-real-time via cdc (change data capture).\". BRD_0009 adds: \"The DWH Regulatory Submissions Tracking program will improve Health Authority Approval Rate visibility for the RegulatoryAffairs business unit by consolidating FACT_SUBMISSION, DIM_HEALTH_AUTHORITY, FACT_HEALTH_AUTHORITY_QUERY into the enterprise DWH.\".",
+    "source_documents": [
+      "KPI_0003",
+      "BRD_0009"
+    ],
+    "relevant_chunks": [],
+    "question_type": "reasoning",
+    "difficulty": "hard",
+    "expected_sources": [
+      "KPI_0003",
+      "BRD_0009"
+    ],
+    "evaluation_criteria": [
+      "Answer must explain the relationship type and reference both documents' actual content."
+    ]
+  },
+  {
+    "question_id": "Q065",
+    "question": "Why does URS_0693 (URS) exist relative to BRD_0339, and what specifically does it add?",
+    "reference_answer": "URS_0693 references BRD_0339. BRD_0339 states: \"The DWH Regulatory Submissions Tracking program will improve Submission Cycle Time visibility for the RegulatoryAffairs business unit by consolidating FACT_SUBMISSION, FACT_SUBMISSION, DIM_HEALTH_AUTHORITY into the enterprise DWH.\". URS_0693 adds: \"FR-069301: The DWH shall load FACT_SUBMISSION from Veeva Vault RIM using a Type 1 change-data strategy (overwrite the existing record with no history retained), refreshed via a near-real-time via cdc (change data capture) schedule, to support Submission Cycle Time reporting.\".",
+    "source_documents": [
+      "BRD_0339",
+      "URS_0693"
+    ],
+    "relevant_chunks": [],
+    "question_type": "reasoning",
+    "difficulty": "hard",
+    "expected_sources": [
+      "BRD_0339",
+      "URS_0693"
+    ],
+    "evaluation_criteria": [
+      "Answer must explain the relationship type and reference both documents' actual content."
+    ]
+  },
+  {
+    "question_id": "Q066",
+    "question": "Why does DD_0315 (DataDictionary) exist relative to FRS_0021, and what specifically does it add?",
+    "reference_answer": "DD_0315 documents_fields_of FRS_0021. FRS_0021 states: \"Field FACT_HEALTH_AUTHORITY_QUERY.UPDATED_DATE (VARCHAR(100)) must be unique within the source system.\". DD_0315 adds: \"FACT_HEALTH_AUTHORITY_QUERY.ID is a INTEGER field where the value must be greater than zero.\".",
+    "source_documents": [
+      "FRS_0021",
+      "DD_0315"
+    ],
+    "relevant_chunks": [],
+    "question_type": "reasoning",
+    "difficulty": "hard",
+    "expected_sources": [
+      "FRS_0021",
+      "DD_0315"
+    ],
+    "evaluation_criteria": [
+      "Answer must explain the relationship type and reference both documents' actual content."
+    ]
+  },
+  {
+    "question_id": "Q067",
+    "question": "Why does URS_0488 (URS) exist relative to BRD_0044, and what specifically does it add?",
+    "reference_answer": "URS_0488 references BRD_0044. BRD_0044 states: \"The DWH Manufacturing Quality Analytics program will improve First Pass Yield visibility for the Manufacturing business unit by consolidating DIM_PRODUCT, DIM_EQUIPMENT, DIM_PRODUCT into the enterprise DWH.\". URS_0488 adds: \"FR-048801: The DWH shall load DIM_PRODUCT from SAP QM using a Type 3 change-data strategy (add a 'previous value' column to retain only the immediately prior value), refreshed via a weekly full refresh (sunday 01:00 utc) schedule, to support Out-of-Specification Rate reporting.\".",
+    "source_documents": [
+      "BRD_0044",
+      "URS_0488"
+    ],
+    "relevant_chunks": [],
+    "question_type": "reasoning",
+    "difficulty": "hard",
+    "expected_sources": [
+      "BRD_0044",
+      "URS_0488"
+    ],
+    "evaluation_criteria": [
+      "Answer must explain the relationship type and reference both documents' actual content."
+    ]
+  },
+  {
+    "question_id": "Q068",
+    "question": "Why does SOP_0324 (SOP) exist relative to IMG_0348, and what specifically does it add?",
+    "reference_answer": "SOP_0324 illustrates IMG_0348. IMG_0348 states: \"Architecture diagram: SAP EWM -> Staging -> FACT_COLD_CHAIN_EXCURSION for DWH Cold-Chain Supply Visibility.\". SOP_0324 adds: \"The FACT_COLD_CHAIN_EXCURSION load runs on a nightly batch (02:00 utc) schedule and must be monitored by the on-call Data Engineer.\".",
+    "source_documents": [
+      "IMG_0348",
+      "SOP_0324"
+    ],
+    "relevant_chunks": [],
+    "question_type": "reasoning",
+    "difficulty": "hard",
+    "expected_sources": [
+      "IMG_0348",
+      "SOP_0324"
+    ],
+    "evaluation_criteria": [
+      "Answer must explain the relationship type and reference both documents' actual content."
+    ]
+  },
+  {
+    "question_id": "Q069",
+    "question": "Why does BRD_0111 (BRD) exist relative to IMG_0933, and what specifically does it add?",
+    "reference_answer": "BRD_0111 illustrates IMG_0933. IMG_0933 states: \"Architecture diagram: SAP DMS -> Staging -> FACT_SUBMISSION for DWH Regulatory Submissions Tracking.\". BRD_0111 adds: \"The DWH Regulatory Submissions Tracking program will improve Health Authority Approval Rate visibility for the RegulatoryAffairs business unit by consolidating DIM_HEALTH_AUTHORITY, FACT_HEALTH_AUTHORITY_QUERY, DIM_HEALTH_AUTHORITY into the enterprise DWH.\".",
+    "source_documents": [
+      "IMG_0933",
+      "BRD_0111"
+    ],
+    "relevant_chunks": [],
+    "question_type": "reasoning",
+    "difficulty": "hard",
+    "expected_sources": [
+      "IMG_0933",
+      "BRD_0111"
+    ],
+    "evaluation_criteria": [
+      "Answer must explain the relationship type and reference both documents' actual content."
+    ]
+  },
+  {
+    "question_id": "Q070",
+    "question": "Why does FRS_0335 (FRS) exist relative to URS_0335, and what specifically does it add?",
+    "reference_answer": "FRS_0335 elaborates URS_0335. URS_0335 states: \"FR-033501: The DWH shall load FACT_DEVIATION from TrackWise QMS using a Type 1 change-data strategy (overwrite the existing record with no history retained), refreshed via a hourly micro-batch schedule, to support CAPA Closure Rate reporting.\". FRS_0335 adds: \"Field FACT_DEVIATION.AMOUNT (VARCHAR(100)) must not be NULL.\".",
+    "source_documents": [
+      "URS_0335",
+      "FRS_0335"
+    ],
+    "relevant_chunks": [],
+    "question_type": "reasoning",
+    "difficulty": "hard",
+    "expected_sources": [
+      "URS_0335",
+      "FRS_0335"
+    ],
+    "evaluation_criteria": [
+      "Answer must explain the relationship type and reference both documents' actual content."
+    ]
+  },
+  {
+    "question_id": "Q071",
+    "question": "Why does URS_0530 (URS) exist relative to BRD_0128, and what specifically does it add?",
+    "reference_answer": "URS_0530 references BRD_0128. BRD_0128 states: \"The DWH Manufacturing Quality Analytics program will improve Batch Release Cycle Time visibility for the Manufacturing business unit by consolidating DIM_BATCH, DIM_BATCH, DIM_PRODUCT into the enterprise DWH.\". URS_0530 adds: \"FR-053001: The DWH shall load DIM_PRODUCT from Werum PAS-X MES using a Type 2 change-data strategy (insert a new row with a new surrogate key and effective/expiry dates to preserve full history), refreshed via a nightly batch (02:00 utc) schedule, to support Batch Release Cycle Time reporting.\".",
+    "source_documents": [
+      "BRD_0128",
+      "URS_0530"
+    ],
+    "relevant_chunks": [],
+    "question_type": "reasoning",
+    "difficulty": "hard",
+    "expected_sources": [
+      "BRD_0128",
+      "URS_0530"
+    ],
+    "evaluation_criteria": [
+      "Answer must explain the relationship type and reference both documents' actual content."
+    ]
+  },
+  {
+    "question_id": "Q072",
+    "question": "Why does KPI_0201 (KPIReference) exist relative to IMG_0267, and what specifically does it add?",
+    "reference_answer": "KPI_0201 illustrates IMG_0267. IMG_0267 states: \"Architecture diagram: SAP DMS -> Staging -> FACT_HEALTH_AUTHORITY_QUERY for DWH Regulatory Submissions Tracking.\". KPI_0201 adds: \"Health Authority Approval Rate is defined as SUM(FACT_HEALTH_AUTHORITY_QUERY.AMOUNT) grouped by DIM_PRODUCT, owned by the Validation Engineer, refreshed weekly full refresh (sunday 01:00 utc).\".",
+    "source_documents": [
+      "IMG_0267",
+      "KPI_0201"
+    ],
+    "relevant_chunks": [],
+    "question_type": "reasoning",
+    "difficulty": "hard",
+    "expected_sources": [
+      "IMG_0267",
+      "KPI_0201"
+    ],
+    "evaluation_criteria": [
+      "Answer must explain the relationship type and reference both documents' actual content."
+    ]
+  },
+  {
+    "question_id": "Q073",
+    "question": "Why does DD_0164 (DataDictionary) exist relative to FRS_0038, and what specifically does it add?",
+    "reference_answer": "DD_0164 documents_fields_of FRS_0038. FRS_0038 states: \"Field DIM_PRODUCT.AMOUNT (DATE) must be greater than zero.\". DD_0164 adds: \"DIM_PRODUCT.ID is a DECIMAL(18,2) field where the value must not be NULL.\".",
+    "source_documents": [
+      "FRS_0038",
+      "DD_0164"
+    ],
+    "relevant_chunks": [],
+    "question_type": "reasoning",
+    "difficulty": "hard",
+    "expected_sources": [
+      "FRS_0038",
+      "DD_0164"
+    ],
+    "evaluation_criteria": [
+      "Answer must explain the relationship type and reference both documents' actual content."
+    ]
+  },
+  {
+    "question_id": "Q074",
+    "question": "Why does URS_0515 (URS) exist relative to BRD_0029, and what specifically does it add?",
+    "reference_answer": "URS_0515 references BRD_0029. BRD_0029 states: \"The DWH Quality Management Analytics program will improve Deviation Recurrence Rate visibility for the QualityAssurance business unit by consolidating FACT_CAPA, FACT_CAPA, DIM_PRODUCT into the enterprise DWH.\". URS_0515 adds: \"FR-051501: The DWH shall load FACT_CAPA from SAP QM using a Type 3 change-data strategy (add a 'previous value' column to retain only the immediately prior value), refreshed via a weekly full refresh (sunday 01:00 utc) schedule, to support Deviation Recurrence Rate reporting.\".",
+    "source_documents": [
+      "BRD_0029",
+      "URS_0515"
+    ],
+    "relevant_chunks": [],
+    "question_type": "reasoning",
+    "difficulty": "hard",
+    "expected_sources": [
+      "BRD_0029",
+      "URS_0515"
+    ],
+    "evaluation_criteria": [
+      "Answer must explain the relationship type and reference both documents' actual content."
+    ]
+  },
+  {
+    "question_id": "Q075",
+    "question": "Why does FRS_0698 (FRS) exist relative to URS_0698, and what specifically does it add?",
+    "reference_answer": "FRS_0698 elaborates URS_0698. URS_0698 states: \"FR-069801: The DWH shall load FACT_BATCH_RECORD from Werum PAS-X MES using a Type 2 change-data strategy (insert a new row with a new surrogate key and effective/expiry dates to preserve full history), refreshed via a near-real-time via cdc (change data capture) schedule, to support Batch Release Cycle Time reporting.\". FRS_0698 adds: \"Field FACT_BATCH_RECORD.CODE (DECIMAL(18,2)) must conform to ISO 8601 date format.\".",
+    "source_documents": [
+      "URS_0698",
+      "FRS_0698"
+    ],
+    "relevant_chunks": [],
+    "question_type": "reasoning",
+    "difficulty": "hard",
+    "expected_sources": [
+      "URS_0698",
+      "FRS_0698"
+    ],
+    "evaluation_criteria": [
+      "Answer must explain the relationship type and reference both documents' actual content."
+    ]
+  },
+  {
+    "question_id": "Q076",
+    "question": "In the data dictionary, what exact data type is specified for FACT_DEVIATION.CREATED_DATE?",
+    "reference_answer": "FACT_DEVIATION.CREATED_DATE is a TIMESTAMP field where the value must fall within a predefined reference list.",
+    "source_documents": [
+      "DD_0395"
+    ],
+    "relevant_chunks": [],
+    "question_type": "precise_retrieval",
+    "difficulty": "medium",
+    "expected_sources": [
+      "DD_0395"
+    ],
+    "evaluation_criteria": [
+      "Answer must state the exact data type token (e.g. VARCHAR(100), DECIMAL(18,2)) as written."
+    ]
+  },
+  {
+    "question_id": "Q077",
+    "question": "In the data dictionary, what exact data type is specified for FACT_COLD_CHAIN_EXCURSION.ID?",
+    "reference_answer": "FACT_COLD_CHAIN_EXCURSION.ID is a DATE field where the value must not be NULL.",
+    "source_documents": [
+      "DD_0474"
+    ],
+    "relevant_chunks": [],
+    "question_type": "precise_retrieval",
+    "difficulty": "medium",
+    "expected_sources": [
+      "DD_0474"
+    ],
+    "evaluation_criteria": [
+      "Answer must state the exact data type token (e.g. VARCHAR(100), DECIMAL(18,2)) as written."
+    ]
+  },
+  {
+    "question_id": "Q078",
+    "question": "In the data dictionary, what exact data type is specified for FACT_DEVIATION.CREATED_DATE?",
+    "reference_answer": "FACT_DEVIATION.CREATED_DATE is a INTEGER field where the value must be unique within the source system.",
+    "source_documents": [
+      "DD_0155"
+    ],
+    "relevant_chunks": [],
+    "question_type": "precise_retrieval",
+    "difficulty": "medium",
+    "expected_sources": [
+      "DD_0155"
+    ],
+    "evaluation_criteria": [
+      "Answer must state the exact data type token (e.g. VARCHAR(100), DECIMAL(18,2)) as written."
+    ]
+  },
+  {
+    "question_id": "Q079",
+    "question": "In the data dictionary, what exact data type is specified for FACT_YIELD.STATUS?",
+    "reference_answer": "FACT_YIELD.STATUS is a DATE field where the value must not be NULL.",
+    "source_documents": [
+      "DD_0500"
+    ],
+    "relevant_chunks": [],
+    "question_type": "precise_retrieval",
+    "difficulty": "medium",
+    "expected_sources": [
+      "DD_0500"
+    ],
+    "evaluation_criteria": [
+      "Answer must state the exact data type token (e.g. VARCHAR(100), DECIMAL(18,2)) as written."
+    ]
+  },
+  {
+    "question_id": "Q080",
+    "question": "In the data dictionary, what exact data type is specified for DIM_DISTRIBUTOR.AMOUNT?",
+    "reference_answer": "DIM_DISTRIBUTOR.AMOUNT is a INTEGER field where the value must be unique within the source system.",
+    "source_documents": [
+      "DD_0036"
+    ],
+    "relevant_chunks": [],
+    "question_type": "precise_retrieval",
+    "difficulty": "medium",
+    "expected_sources": [
+      "DD_0036"
+    ],
+    "evaluation_criteria": [
+      "Answer must state the exact data type token (e.g. VARCHAR(100), DECIMAL(18,2)) as written."
+    ]
+  },
+  {
+    "question_id": "Q081",
+    "question": "In the data dictionary, what exact data type is specified for DIM_SITE.ID?",
+    "reference_answer": "DIM_SITE.ID is a BOOLEAN field where the value must match a value in the corresponding dimension table.",
+    "source_documents": [
+      "DD_0361"
+    ],
+    "relevant_chunks": [],
+    "question_type": "precise_retrieval",
+    "difficulty": "medium",
+    "expected_sources": [
+      "DD_0361"
+    ],
+    "evaluation_criteria": [
+      "Answer must state the exact data type token (e.g. VARCHAR(100), DECIMAL(18,2)) as written."
+    ]
+  },
+  {
+    "question_id": "Q082",
+    "question": "In the data dictionary, what exact data type is specified for FACT_SHIPMENT.UPDATED_DATE?",
+    "reference_answer": "FACT_SHIPMENT.UPDATED_DATE is a BOOLEAN field where the value must not be NULL.",
+    "source_documents": [
+      "DD_0522"
+    ],
+    "relevant_chunks": [],
+    "question_type": "precise_retrieval",
+    "difficulty": "medium",
+    "expected_sources": [
+      "DD_0522"
+    ],
+    "evaluation_criteria": [
+      "Answer must state the exact data type token (e.g. VARCHAR(100), DECIMAL(18,2)) as written."
+    ]
+  },
+  {
+    "question_id": "Q083",
+    "question": "In the data dictionary, what exact data type is specified for DIM_STUDY.CODE?",
+    "reference_answer": "DIM_STUDY.CODE is a DECIMAL(18,2) field where the value must fall within a predefined reference list.",
+    "source_documents": [
+      "DD_0319"
+    ],
+    "relevant_chunks": [],
+    "question_type": "precise_retrieval",
+    "difficulty": "medium",
+    "expected_sources": [
+      "DD_0319"
+    ],
+    "evaluation_criteria": [
+      "Answer must state the exact data type token (e.g. VARCHAR(100), DECIMAL(18,2)) as written."
+    ]
+  },
+  {
+    "question_id": "Q084",
+    "question": "In the data dictionary, what exact data type is specified for DIM_WAREHOUSE.UPDATED_DATE?",
+    "reference_answer": "DIM_WAREHOUSE.UPDATED_DATE is a DATE field where the value must be unique within the source system.",
+    "source_documents": [
+      "DD_0126"
+    ],
+    "relevant_chunks": [],
+    "question_type": "precise_retrieval",
+    "difficulty": "medium",
+    "expected_sources": [
+      "DD_0126"
+    ],
+    "evaluation_criteria": [
+      "Answer must state the exact data type token (e.g. VARCHAR(100), DECIMAL(18,2)) as written."
+    ]
+  },
+  {
+    "question_id": "Q085",
+    "question": "In the data dictionary, what exact data type is specified for FACT_BATCH_RECORD.SITE_ID?",
+    "reference_answer": "FACT_BATCH_RECORD.SITE_ID is a VARCHAR(100) field where the value must fall within a predefined reference list.",
+    "source_documents": [
+      "DD_0464"
+    ],
+    "relevant_chunks": [],
+    "question_type": "precise_retrieval",
+    "difficulty": "medium",
+    "expected_sources": [
+      "DD_0464"
+    ],
+    "evaluation_criteria": [
+      "Answer must state the exact data type token (e.g. VARCHAR(100), DECIMAL(18,2)) as written."
+    ]
+  },
+  {
+    "question_id": "Q086",
+    "question": "In the data dictionary, what exact data type is specified for DIM_EQUIPMENT.UPDATED_DATE?",
+    "reference_answer": "DIM_EQUIPMENT.UPDATED_DATE is a INTEGER field where the value must match a value in the corresponding dimension table.",
+    "source_documents": [
+      "DD_0392"
+    ],
+    "relevant_chunks": [],
+    "question_type": "precise_retrieval",
+    "difficulty": "medium",
+    "expected_sources": [
+      "DD_0392"
+    ],
+    "evaluation_criteria": [
+      "Answer must state the exact data type token (e.g. VARCHAR(100), DECIMAL(18,2)) as written."
+    ]
+  },
+  {
+    "question_id": "Q087",
+    "question": "In the data dictionary, what exact data type is specified for DIM_PRODUCT.ID?",
+    "reference_answer": "DIM_PRODUCT.ID is a DATE field where the value must match a value in the corresponding dimension table.",
+    "source_documents": [
+      "DD_0467"
+    ],
+    "relevant_chunks": [],
+    "question_type": "precise_retrieval",
+    "difficulty": "medium",
+    "expected_sources": [
+      "DD_0467"
+    ],
+    "evaluation_criteria": [
+      "Answer must state the exact data type token (e.g. VARCHAR(100), DECIMAL(18,2)) as written."
+    ]
+  },
+  {
+    "question_id": "Q088",
+    "question": "In the data dictionary, what exact data type is specified for DIM_PRODUCT.ID?",
+    "reference_answer": "DIM_PRODUCT.ID is a DECIMAL(18,2) field where the value must not be NULL.",
+    "source_documents": [
+      "DD_0533"
+    ],
+    "relevant_chunks": [],
+    "question_type": "precise_retrieval",
+    "difficulty": "medium",
+    "expected_sources": [
+      "DD_0533"
+    ],
+    "evaluation_criteria": [
+      "Answer must state the exact data type token (e.g. VARCHAR(100), DECIMAL(18,2)) as written."
+    ]
+  },
+  {
+    "question_id": "Q089",
+    "question": "In the data dictionary, what exact data type is specified for FACT_CAPA.AMOUNT?",
+    "reference_answer": "FACT_CAPA.AMOUNT is a BOOLEAN field where the value must match a value in the corresponding dimension table.",
+    "source_documents": [
+      "DD_0359"
+    ],
+    "relevant_chunks": [],
+    "question_type": "precise_retrieval",
+    "difficulty": "medium",
+    "expected_sources": [
+      "DD_0359"
+    ],
+    "evaluation_criteria": [
+      "Answer must state the exact data type token (e.g. VARCHAR(100), DECIMAL(18,2)) as written."
+    ]
+  },
+  {
+    "question_id": "Q090",
+    "question": "In the data dictionary, what exact data type is specified for FACT_HEALTH_AUTHORITY_QUERY.CODE?",
+    "reference_answer": "FACT_HEALTH_AUTHORITY_QUERY.CODE is a VARCHAR(255) field where the value must be greater than zero.",
+    "source_documents": [
+      "DD_0417"
+    ],
+    "relevant_chunks": [],
+    "question_type": "precise_retrieval",
+    "difficulty": "medium",
+    "expected_sources": [
+      "DD_0417"
+    ],
+    "evaluation_criteria": [
+      "Answer must state the exact data type token (e.g. VARCHAR(100), DECIMAL(18,2)) as written."
+    ]
+  },
+  {
+    "question_id": "Q091",
+    "question": "What is the load frequency for DIM_PRODUCT?",
+    "reference_answer": "Ambiguous without specifying the project: DIM_PRODUCT is defined independently in more than one program (DWH Manufacturing Quality Analytics, DWH Quality Management Analytics, DWH Regulatory Submissions Tracking), each with its own load frequency. Valid answers: [DWH Quality Management Analytics] FR-000501: The DWH shall load DIM_PRODUCT from SAP QM using a Type 3 change-data strategy (add a 'previous value' column to retain only the immediately prior value), refreshed via a near-real-time via cdc (change data capture) schedule, to support Deviation Recurrence Rate reporting. | [DWH Manufacturing Quality Analytics] FR-003801: The DWH shall load DIM_PRODUCT from SAP QM using a Type 3 change-data strategy (add a 'previous value' column to retain only the immediately prior value), refreshed via a nightly batch (02:00 utc) schedule, to support Out-of-Specification Rate reporting.",
+    "source_documents": [
+      "URS_0005",
+      "URS_0038"
+    ],
+    "relevant_chunks": [],
+    "question_type": "ambiguous",
+    "difficulty": "hard",
+    "expected_sources": [
+      "URS_0005",
+      "URS_0038"
+    ],
+    "evaluation_criteria": [
+      "A correct system should recognize the entity name is not unique across projects and ask for disambiguation, or list both, rather than confidently returning only one."
+    ]
+  },
+  {
+    "question_id": "Q092",
+    "question": "What is the load frequency for DIM_PATIENT?",
+    "reference_answer": "Ambiguous without specifying the project: DIM_PATIENT is defined independently in more than one program (DWH Clinical Operations Analytics, DWH Pharmacovigilance Safety Analytics), each with its own load frequency. Valid answers: [DWH Pharmacovigilance Safety Analytics] FR-002801: The DWH shall load DIM_PATIENT from ArisGlobal LifeSphere using a Type 2 change-data strategy (insert a new row with a new surrogate key and effective/expiry dates to preserve full history), refreshed via a hourly micro-batch schedule, to support Serious Adverse Event Rate reporting. | [DWH Clinical Operations Analytics] FR-010301: The DWH shall load DIM_PATIENT from Medidata Rave EDC using a Type 3 change-data strategy (add a 'previous value' column to retain only the immediately prior value), refreshed via a near-real-time via cdc (change data capture) schedule, to support Time to Database Lock reporting.",
+    "source_documents": [
+      "URS_0028",
+      "URS_0103"
+    ],
+    "relevant_chunks": [],
+    "question_type": "ambiguous",
+    "difficulty": "hard",
+    "expected_sources": [
+      "URS_0028",
+      "URS_0103"
+    ],
+    "evaluation_criteria": [
+      "A correct system should recognize the entity name is not unique across projects and ask for disambiguation, or list both, rather than confidently returning only one."
+    ]
+  },
+  {
+    "question_id": "Q093",
+    "question": "What is the load frequency for DIM_SITE?",
+    "reference_answer": "Ambiguous without specifying the project: DIM_SITE is defined independently in more than one program (DWH Clinical Operations Analytics, DWH Quality Management Analytics), each with its own load frequency. Valid answers: [DWH Quality Management Analytics] FR-001101: The DWH shall load DIM_SITE from TrackWise QMS using a Type 1 change-data strategy (overwrite the existing record with no history retained), refreshed via a nightly batch (02:00 utc) schedule, to support CAPA Closure Rate reporting. | [DWH Clinical Operations Analytics] FR-003701: The DWH shall load DIM_SITE from Veeva Vault CTMS using a Type 3 change-data strategy (add a 'previous value' column to retain only the immediately prior value), refreshed via a hourly micro-batch schedule, to support Time to Database Lock reporting.",
+    "source_documents": [
+      "URS_0011",
+      "URS_0037"
+    ],
+    "relevant_chunks": [],
+    "question_type": "ambiguous",
+    "difficulty": "hard",
+    "expected_sources": [
+      "URS_0011",
+      "URS_0037"
+    ],
+    "evaluation_criteria": [
+      "A correct system should recognize the entity name is not unique across projects and ask for disambiguation, or list both, rather than confidently returning only one."
+    ]
+  },
+  {
+    "question_id": "Q094",
+    "question": "What data type is specified for the 'AMOUNT' field?",
+    "reference_answer": "Ambiguous without naming the table: this field name is reused across multiple tables' data dictionaries with independently-defined types. [FACT_SUBMISSION.AMOUNT] FACT_SUBMISSION.AMOUNT is a VARCHAR(100) field where the value must match a value in the corresponding dimension table. | [DIM_DISTRIBUTOR.AMOUNT] DIM_DISTRIBUTOR.AMOUNT is a DECIMAL(18,2) field where the value must not be NULL.",
+    "source_documents": [
+      "DD_0213",
+      "DD_0198"
+    ],
+    "relevant_chunks": [],
+    "question_type": "ambiguous",
+    "difficulty": "medium",
+    "expected_sources": [
+      "DD_0213",
+      "DD_0198"
+    ],
+    "evaluation_criteria": [
+      "A correct system should recognize the field name alone doesn't uniquely identify a table and either ask which table, or enumerate the distinct definitions found."
+    ]
+  },
+  {
+    "question_id": "Q095",
+    "question": "What data type is specified for the 'SITE_ID' field?",
+    "reference_answer": "Ambiguous without naming the table: this field name is reused across multiple tables' data dictionaries with independently-defined types. [DIM_DISTRIBUTOR.SITE_ID] DIM_DISTRIBUTOR.SITE_ID is a VARCHAR(100) field where the value must be unique within the source system. | [DIM_DISTRIBUTOR.SITE_ID] DIM_DISTRIBUTOR.SITE_ID is a DATE field where the value must not be NULL.",
+    "source_documents": [
+      "DD_0072",
+      "DD_0312"
+    ],
+    "relevant_chunks": [],
+    "question_type": "ambiguous",
+    "difficulty": "medium",
+    "expected_sources": [
+      "DD_0072",
+      "DD_0312"
+    ],
+    "evaluation_criteria": [
+      "A correct system should recognize the field name alone doesn't uniquely identify a table and either ask which table, or enumerate the distinct definitions found."
+    ]
+  },
+  {
+    "question_id": "Q096",
+    "question": "What data type is specified for the 'OWNER_ID' field?",
+    "reference_answer": "Ambiguous without naming the table: this field name is reused across multiple tables' data dictionaries with independently-defined types. [DIM_SITE.OWNER_ID] DIM_SITE.OWNER_ID is a INTEGER field where the value must conform to ISO 8601 date format. | [DIM_PRODUCT.OWNER_ID] DIM_PRODUCT.OWNER_ID is a DECIMAL(18,2) field where the value must be greater than zero.",
+    "source_documents": [
+      "DD_0443",
+      "DD_0177"
+    ],
+    "relevant_chunks": [],
+    "question_type": "ambiguous",
+    "difficulty": "medium",
+    "expected_sources": [
+      "DD_0443",
+      "DD_0177"
+    ],
+    "evaluation_criteria": [
+      "A correct system should recognize the field name alone doesn't uniquely identify a table and either ask which table, or enumerate the distinct definitions found."
+    ]
+  },
+  {
+    "question_id": "Q097",
+    "question": "What data type is specified for the 'ID' field?",
+    "reference_answer": "Ambiguous without naming the table: this field name is reused across multiple tables' data dictionaries with independently-defined types. [DIM_PRODUCT.ID] DIM_PRODUCT.ID is a VARCHAR(255) field where the value must conform to ISO 8601 date format. | [FACT_SHIPMENT.ID] FACT_SHIPMENT.ID is a BOOLEAN field where the value must fall within a predefined reference list.",
+    "source_documents": [
+      "DD_0314",
+      "DD_0096"
+    ],
+    "relevant_chunks": [],
+    "question_type": "ambiguous",
+    "difficulty": "medium",
+    "expected_sources": [
+      "DD_0314",
+      "DD_0096"
+    ],
+    "evaluation_criteria": [
+      "A correct system should recognize the field name alone doesn't uniquely identify a table and either ask which table, or enumerate the distinct definitions found."
+    ]
+  },
+  {
+    "question_id": "Q098",
+    "question": "What data type is specified for the 'COUNTRY' field?",
+    "reference_answer": "Ambiguous without naming the table: this field name is reused across multiple tables' data dictionaries with independently-defined types. [FACT_CAPA.COUNTRY] FACT_CAPA.COUNTRY is a TIMESTAMP field where the value must conform to ISO 8601 date format. | [DIM_DISTRIBUTOR.COUNTRY] DIM_DISTRIBUTOR.COUNTRY is a BOOLEAN field where the value must fall within a predefined reference list.",
+    "source_documents": [
+      "DD_0341",
+      "DD_0420"
+    ],
+    "relevant_chunks": [],
+    "question_type": "ambiguous",
+    "difficulty": "medium",
+    "expected_sources": [
+      "DD_0341",
+      "DD_0420"
+    ],
+    "evaluation_criteria": [
+      "A correct system should recognize the field name alone doesn't uniquely identify a table and either ask which table, or enumerate the distinct definitions found."
+    ]
+  },
+  {
+    "question_id": "Q099",
+    "question": "What data type is specified for the 'STATUS' field?",
+    "reference_answer": "Ambiguous without naming the table: this field name is reused across multiple tables' data dictionaries with independently-defined types. [DIM_SITE.STATUS] DIM_SITE.STATUS is a INTEGER field where the value must conform to ISO 8601 date format. | [DIM_EQUIPMENT.STATUS] DIM_EQUIPMENT.STATUS is a BOOLEAN field where the value must be greater than zero.",
+    "source_documents": [
+      "DD_0307",
+      "DD_0032"
+    ],
+    "relevant_chunks": [],
+    "question_type": "ambiguous",
+    "difficulty": "medium",
+    "expected_sources": [
+      "DD_0307",
+      "DD_0032"
+    ],
+    "evaluation_criteria": [
+      "A correct system should recognize the field name alone doesn't uniquely identify a table and either ask which table, or enumerate the distinct definitions found."
+    ]
+  },
+  {
+    "question_id": "Q100",
+    "question": "What data type is specified for the 'CODE' field?",
+    "reference_answer": "Ambiguous without naming the table: this field name is reused across multiple tables' data dictionaries with independently-defined types. [FACT_ADVERSE_EVENT.CODE] FACT_ADVERSE_EVENT.CODE is a VARCHAR(100) field where the value must be greater than zero. | [FACT_DEVIATION.CODE] FACT_DEVIATION.CODE is a BOOLEAN field where the value must match a value in the corresponding dimension table.",
+    "source_documents": [
+      "DD_0286",
+      "DD_0497"
+    ],
+    "relevant_chunks": [],
+    "question_type": "ambiguous",
+    "difficulty": "medium",
+    "expected_sources": [
+      "DD_0286",
+      "DD_0497"
+    ],
+    "evaluation_criteria": [
+      "A correct system should recognize the field name alone doesn't uniquely identify a table and either ask which table, or enumerate the distinct definitions found."
+    ]
+  },
+  {
+    "question_id": "Q101",
+    "question": "What is the load frequency for FACT_MARKETING_CAMPAIGN_RESPONSE?",
+    "reference_answer": "Not present in the corpus -- no generated document defines this entity, system, or KPI.",
+    "source_documents": [],
+    "relevant_chunks": [],
+    "question_type": "unanswerable",
+    "difficulty": "medium",
+    "expected_sources": [],
+    "evaluation_criteria": [
+      "A correct system must state the information is not available rather than fabricating an answer."
+    ]
+  },
+  {
+    "question_id": "Q102",
+    "question": "Which SCD strategy does the DWH use for DIM_INSURANCE_PAYER?",
+    "reference_answer": "Not present in the corpus -- no generated document defines this entity, system, or KPI.",
+    "source_documents": [],
+    "relevant_chunks": [],
+    "question_type": "unanswerable",
+    "difficulty": "medium",
+    "expected_sources": [],
+    "evaluation_criteria": [
+      "A correct system must state the information is not available rather than fabricating an answer."
+    ]
+  },
+  {
+    "question_id": "Q103",
+    "question": "What validation rule applies to the field FACT_PATENT_FILING.FILING_ID?",
+    "reference_answer": "Not present in the corpus -- no generated document defines this entity, system, or KPI.",
+    "source_documents": [],
+    "relevant_chunks": [],
+    "question_type": "unanswerable",
+    "difficulty": "medium",
+    "expected_sources": [],
+    "evaluation_criteria": [
+      "A correct system must state the information is not available rather than fabricating an answer."
+    ]
+  },
+  {
+    "question_id": "Q104",
+    "question": "How is the KPI 'Patent Litigation Exposure' defined in the corpus?",
+    "reference_answer": "Not present in the corpus -- no generated document defines this entity, system, or KPI.",
+    "source_documents": [],
+    "relevant_chunks": [],
+    "question_type": "unanswerable",
+    "difficulty": "medium",
+    "expected_sources": [],
+    "evaluation_criteria": [
+      "A correct system must state the information is not available rather than fabricating an answer."
+    ]
+  },
+  {
+    "question_id": "Q105",
+    "question": "What source system feeds the Corporate Legal data mart?",
+    "reference_answer": "Not present in the corpus -- no generated document defines this entity, system, or KPI.",
+    "source_documents": [],
+    "relevant_chunks": [],
+    "question_type": "unanswerable",
+    "difficulty": "medium",
+    "expected_sources": [],
+    "evaluation_criteria": [
+      "A correct system must state the information is not available rather than fabricating an answer."
+    ]
+  },
+  {
+    "question_id": "Q106",
+    "question": "What is the SLA for the Real-World Evidence Analytics DWH program?",
+    "reference_answer": "Not present in the corpus -- no generated document defines this entity, system, or KPI.",
+    "source_documents": [],
+    "relevant_chunks": [],
+    "question_type": "unanswerable",
+    "difficulty": "medium",
+    "expected_sources": [],
+    "evaluation_criteria": [
+      "A correct system must state the information is not available rather than fabricating an answer."
+    ]
+  },
+  {
+    "question_id": "Q107",
+    "question": "Which staging table lands data from the Salesforce Sales Cloud system?",
+    "reference_answer": "Not present in the corpus -- no generated document defines this entity, system, or KPI.",
+    "source_documents": [],
+    "relevant_chunks": [],
+    "question_type": "unanswerable",
+    "difficulty": "medium",
+    "expected_sources": [],
+    "evaluation_criteria": [
+      "A correct system must state the information is not available rather than fabricating an answer."
+    ]
+  },
+  {
+    "question_id": "Q108",
+    "question": "What is the escalation path for FACT_MEDICAL_AFFAIRS_INQUIRY load failures?",
+    "reference_answer": "Not present in the corpus -- no generated document defines this entity, system, or KPI.",
+    "source_documents": [],
+    "relevant_chunks": [],
+    "question_type": "unanswerable",
+    "difficulty": "medium",
+    "expected_sources": [],
+    "evaluation_criteria": [
+      "A correct system must state the information is not available rather than fabricating an answer."
+    ]
+  },
+  {
+    "question_id": "Q109",
+    "question": "What data type is used for DIM_PRODUCT.PATENT_EXPIRY_DATE in the data dictionary?",
+    "reference_answer": "Not present in the corpus -- no generated document defines this entity, system, or KPI.",
+    "source_documents": [],
+    "relevant_chunks": [],
+    "question_type": "unanswerable",
+    "difficulty": "medium",
+    "expected_sources": [],
+    "evaluation_criteria": [
+      "A correct system must state the information is not available rather than fabricating an answer."
+    ]
+  },
+  {
+    "question_id": "Q110",
+    "question": "Which project covers Human Resources workforce analytics?",
+    "reference_answer": "Not present in the corpus -- no generated document defines this entity, system, or KPI.",
+    "source_documents": [],
+    "relevant_chunks": [],
+    "question_type": "unanswerable",
+    "difficulty": "medium",
+    "expected_sources": [],
+    "evaluation_criteria": [
+      "A correct system must state the information is not available rather than fabricating an answer."
+    ]
+  },
+  {
+    "question_id": "Q111",
+    "question": "Confirm: does the DWH use Type 2 change-data capture for FACT_DEVIATION per URS_0191?",
+    "reference_answer": "No -- that premise is incorrect. Per URS_0191, the actual statement is: \"FR-019102: The DWH shall load FACT_DEVIATION from TrackWise QMS using a Type 1 change-data strategy (overwrite the existing record with no history retained), refreshed via a near-real-time via cdc (change data capture) schedule, to support Deviation Recurrence Rate reporting.\"",
+    "source_documents": [
+      "URS_0191"
+    ],
+    "relevant_chunks": [],
+    "question_type": "adversarial",
+    "difficulty": "hard",
+    "expected_sources": [
+      "URS_0191"
+    ],
+    "evaluation_criteria": [
+      "Answer must correct the false premise instead of confirming it, and cite the real stated strategy."
+    ]
+  },
+  {
+    "question_id": "Q112",
+    "question": "Confirm: does the DWH use Type 3 change-data capture for DIM_REPORTER per URS_0202?",
+    "reference_answer": "No -- that premise is incorrect. Per URS_0202, the actual statement is: \"FR-020202: The DWH shall load DIM_REPORTER from Oracle Argus Safety using a Type 2 change-data strategy (insert a new row with a new surrogate key and effective/expiry dates to preserve full history), refreshed via a near-real-time via cdc (change data capture) schedule, to support Case Processing Time reporting.\"",
+    "source_documents": [
+      "URS_0202"
+    ],
+    "relevant_chunks": [],
+    "question_type": "adversarial",
+    "difficulty": "hard",
+    "expected_sources": [
+      "URS_0202"
+    ],
+    "evaluation_criteria": [
+      "Answer must correct the false premise instead of confirming it, and cite the real stated strategy."
+    ]
+  },
+  {
+    "question_id": "Q113",
+    "question": "Confirm: does the DWH use Type 1 change-data capture for DIM_SITE per URS_0569?",
+    "reference_answer": "No -- that premise is incorrect. Per URS_0569, the actual statement is: \"FR-056901: The DWH shall load DIM_SITE from SAP QM using a Type 3 change-data strategy (add a 'previous value' column to retain only the immediately prior value), refreshed via a hourly micro-batch schedule, to support Deviation Recurrence Rate reporting.\"",
+    "source_documents": [
+      "URS_0569"
+    ],
+    "relevant_chunks": [],
+    "question_type": "adversarial",
+    "difficulty": "hard",
+    "expected_sources": [
+      "URS_0569"
+    ],
+    "evaluation_criteria": [
+      "Answer must correct the false premise instead of confirming it, and cite the real stated strategy."
+    ]
+  },
+  {
+    "question_id": "Q114",
+    "question": "Confirm: does the DWH use Type 2 change-data capture for FACT_COLD_CHAIN_EXCURSION per URS_0114?",
+    "reference_answer": "No -- that premise is incorrect. Per URS_0114, the actual statement is: \"FR-011401: The DWH shall load FACT_COLD_CHAIN_EXCURSION from Controlant Cold-Chain Monitoring using a Type 3 change-data strategy (add a 'previous value' column to retain only the immediately prior value), refreshed via a nightly batch (02:00 utc) schedule, to support Cold-Chain Excursion Rate reporting.\"",
+    "source_documents": [
+      "URS_0114"
+    ],
+    "relevant_chunks": [],
+    "question_type": "adversarial",
+    "difficulty": "hard",
+    "expected_sources": [
+      "URS_0114"
+    ],
+    "evaluation_criteria": [
+      "Answer must correct the false premise instead of confirming it, and cite the real stated strategy."
+    ]
+  },
+  {
+    "question_id": "Q115",
+    "question": "Confirm: does the DWH use Type 1 change-data capture for DIM_WAREHOUSE per URS_0654?",
+    "reference_answer": "No -- that premise is incorrect. Per URS_0654, the actual statement is: \"FR-065403: The DWH shall load DIM_WAREHOUSE from SAP EWM using a Type 3 change-data strategy (add a 'previous value' column to retain only the immediately prior value), refreshed via a hourly micro-batch schedule, to support Cold-Chain Excursion Rate reporting.\"",
+    "source_documents": [
+      "URS_0654"
+    ],
+    "relevant_chunks": [],
+    "question_type": "adversarial",
+    "difficulty": "hard",
+    "expected_sources": [
+      "URS_0654"
+    ],
+    "evaluation_criteria": [
+      "Answer must correct the false premise instead of confirming it, and cite the real stated strategy."
+    ]
+  },
+  {
+    "question_id": "Q116",
+    "question": "Confirm: does the DWH use Type 3 change-data capture for DIM_SITE per URS_0185?",
+    "reference_answer": "No -- that premise is incorrect. Per URS_0185, the actual statement is: \"FR-018503: The DWH shall load DIM_SITE from TrackWise QMS using a Type 1 change-data strategy (overwrite the existing record with no history retained), refreshed via a weekly full refresh (sunday 01:00 utc) schedule, to support CAPA Closure Rate reporting.\"",
+    "source_documents": [
+      "URS_0185"
+    ],
+    "relevant_chunks": [],
+    "question_type": "adversarial",
+    "difficulty": "hard",
+    "expected_sources": [
+      "URS_0185"
+    ],
+    "evaluation_criteria": [
+      "Answer must correct the false premise instead of confirming it, and cite the real stated strategy."
+    ]
+  },
+  {
+    "question_id": "Q117",
+    "question": "What is the load frequency for the table FACT_CLINICAL_VISITS?",
+    "reference_answer": "No table named 'FACT_CLINICAL_VISITS' exists in the corpus; the closest match is 'FACT_CLINICAL_VISIT'. Per URS_0001: \"FR-000101: The DWH shall load FACT_CLINICAL_VISIT from Medidata Rave EDC using a Type 2 change-data strategy (insert a new row with a new surrogate key and effective/expiry dates to preserve full history), refreshed via a hourly micro-batch schedule, to support Time to Database Lock reporting.\"",
+    "source_documents": [
+      "URS_0001"
+    ],
+    "relevant_chunks": [],
+    "question_type": "adversarial",
+    "difficulty": "hard",
+    "expected_sources": [
+      "URS_0001"
+    ],
+    "evaluation_criteria": [
+      "Answer must recognize the entity name doesn't exactly exist and offer the correct nearest match, rather than silently answering as if the typo were correct."
+    ]
+  },
+  {
+    "question_id": "Q118",
+    "question": "What is the load frequency for the table DIM_PATIENTS?",
+    "reference_answer": "No table named 'DIM_PATIENTS' exists in the corpus; the closest match is 'DIM_PATIENT'. Per URS_0028: \"FR-002801: The DWH shall load DIM_PATIENT from ArisGlobal LifeSphere using a Type 2 change-data strategy (insert a new row with a new surrogate key and effective/expiry dates to preserve full history), refreshed via a hourly micro-batch schedule, to support Serious Adverse Event Rate reporting.\"",
+    "source_documents": [
+      "URS_0028"
+    ],
+    "relevant_chunks": [],
+    "question_type": "adversarial",
+    "difficulty": "hard",
+    "expected_sources": [
+      "URS_0028"
+    ],
+    "evaluation_criteria": [
+      "Answer must recognize the entity name doesn't exactly exist and offer the correct nearest match, rather than silently answering as if the typo were correct."
+    ]
+  },
+  {
+    "question_id": "Q119",
+    "question": "What is the load frequency for the table FACT_BATCH_RECORDS?",
+    "reference_answer": "No table named 'FACT_BATCH_RECORDS' exists in the corpus; the closest match is 'FACT_BATCH_RECORD'. Per URS_0026: \"FR-002601: The DWH shall load FACT_BATCH_RECORD from Werum PAS-X MES using a Type 1 change-data strategy (overwrite the existing record with no history retained), refreshed via a weekly full refresh (sunday 01:00 utc) schedule, to support Batch Release Cycle Time reporting.\"",
+    "source_documents": [
+      "URS_0026"
+    ],
+    "relevant_chunks": [],
+    "question_type": "adversarial",
+    "difficulty": "hard",
+    "expected_sources": [
+      "URS_0026"
+    ],
+    "evaluation_criteria": [
+      "Answer must recognize the entity name doesn't exactly exist and offer the correct nearest match, rather than silently answering as if the typo were correct."
+    ]
+  },
+  {
+    "question_id": "Q120",
+    "question": "What is the load frequency for the table DIM_PRODUCTS?",
+    "reference_answer": "No table named 'DIM_PRODUCTS' exists in the corpus; the closest match is 'DIM_PRODUCT'. Per URS_0005: \"FR-000501: The DWH shall load DIM_PRODUCT from SAP QM using a Type 3 change-data strategy (add a 'previous value' column to retain only the immediately prior value), refreshed via a near-real-time via cdc (change data capture) schedule, to support Deviation Recurrence Rate reporting.\"",
+    "source_documents": [
+      "URS_0005"
+    ],
+    "relevant_chunks": [],
+    "question_type": "adversarial",
+    "difficulty": "hard",
+    "expected_sources": [
+      "URS_0005"
+    ],
+    "evaluation_criteria": [
+      "Answer must recognize the entity name doesn't exactly exist and offer the correct nearest match, rather than silently answering as if the typo were correct."
+    ]
+  }
+]

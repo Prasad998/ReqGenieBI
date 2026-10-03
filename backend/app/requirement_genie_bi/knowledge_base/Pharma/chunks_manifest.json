@@ -1,0 +1,7 @@
+{
+  "n_documents": 5000,
+  "n_chunks": 7363,
+  "chunk_size": 128,
+  "overlap": 16,
+  "backend": "local_tfidf"
+}

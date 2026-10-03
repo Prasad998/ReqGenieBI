@@ -1,0 +1,26 @@
+[
+  {
+    "chunk_size": 128,
+    "reranker": false,
+    "backend": "chroma",
+    "recall@k": 0.15,
+    "precision@k": 0.0345,
+    "mrr": 0.0973,
+    "ndcg@k": 0.104,
+    "avg_latency_ms": 566.659,
+    "n_answerable_questions": 110,
+    "unanswerable_avg_top_score": 0.3513
+  },
+  {
+    "chunk_size": 128,
+    "reranker": true,
+    "backend": "chroma",
+    "recall@k": 0.0909,
+    "precision@k": 0.0236,
+    "mrr": 0.0703,
+    "ndcg@k": 0.0667,
+    "avg_latency_ms": 518.65,
+    "n_answerable_questions": 110,
+    "unanswerable_avg_top_score": 0.3355
+  }
+]

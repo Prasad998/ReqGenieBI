@@ -1,0 +1,71 @@
+2026-09-08 05:38:18,456 — kb_enrichment — INFO — Loaded KB store [DWH_c64] via local_tfidf fallback
+2026-09-08 05:38:18,457 — kb_enrichment — INFO — Chroma/Azure unavailable for [Marketting] (No module named 'langchain_chroma'); trying local fallback.
+2026-09-08 05:38:18,458 — kb_enrichment — WARNING — No usable store found for subject [Marketting] (checked chroma_db/ and local_store/)
+2026-09-08 05:38:18,458 — kb_enrichment — INFO — Chroma/Azure unavailable for [Sales] (No module named 'langchain_chroma'); trying local fallback.
+2026-09-08 05:38:18,459 — kb_enrichment — WARNING — No usable store found for subject [Sales] (checked chroma_db/ and local_store/)
+2026-09-08 05:38:18,459 — kb_enrichment — WARNING — No usable store found for subject [user_upload] (checked chroma_db/ and local_store/)
+2026-09-08 05:38:18,742 — kb_enrichment — INFO — Loaded KB store [DWH_c128] via local_tfidf fallback
+2026-09-08 05:38:18,743 — kb_enrichment — WARNING — No usable store found for subject [Finance] (checked chroma_db/ and local_store/)
+2026-09-08 05:38:18,744 — kb_enrichment — WARNING — No usable store found for subject [CallTranscripts] (checked chroma_db/ and local_store/)
+2026-09-08 05:38:18,785 — kb_enrichment — INFO — Loaded KB store [DWH_c32] via local_tfidf fallback
+2026-09-08 05:38:18,825 — kb_enrichment — INFO — Loaded KB store [DWH] via local_tfidf fallback
+2026-09-08 05:38:18,825 — kb_enrichment — INFO — ▶ START KB ENRICHMENT
+2026-09-08 05:38:42,702 — kb_enrichment — INFO — ▶ START KB ENRICHMENT
+2026-09-08 05:38:42,702 — kb_enrichment — INFO — Chroma/Azure unavailable for [Marketting] (No module named 'langchain_chroma'); trying local fallback.
+2026-09-08 05:38:42,702 — kb_enrichment — WARNING — No usable store found for subject [Marketting] (checked chroma_db/ and local_store/)
+2026-09-08 05:38:42,703 — kb_enrichment — INFO — Chroma/Azure unavailable for [Sales] (No module named 'langchain_chroma'); trying local fallback.
+2026-09-08 05:38:42,703 — kb_enrichment — WARNING — No usable store found for subject [Sales] (checked chroma_db/ and local_store/)
+2026-09-08 05:38:42,703 — kb_enrichment — WARNING — No usable store found for subject [user_upload] (checked chroma_db/ and local_store/)
+2026-09-08 05:38:42,703 — kb_enrichment — WARNING — No usable store found for subject [Finance] (checked chroma_db/ and local_store/)
+2026-09-08 05:38:42,703 — kb_enrichment — WARNING — No usable store found for subject [CallTranscripts] (checked chroma_db/ and local_store/)
+2026-09-08 05:38:42,720 — kb_enrichment — INFO — Loaded KB store [DWH] via local_tfidf fallback
+2026-09-08 05:38:42,721 — kb_enrichment — INFO — [KB] project_background: 0 snippets
+2026-09-08 05:38:42,723 — kb_enrichment — INFO — [KB] business_req_technical: 0 snippets
+2026-09-08 05:38:42,723 — kb_enrichment — INFO — ✔ END KB ENRICHMENT
+2026-09-08 05:39:16,698 — kb_enrichment — INFO — ▶ START KB ENRICHMENT
+2026-09-08 05:39:16,698 — kb_enrichment — INFO — Chroma/Azure unavailable for [Marketting] (No module named 'langchain_chroma'); trying local fallback.
+2026-09-08 05:39:16,698 — kb_enrichment — WARNING — No usable store found for subject [Marketting] (checked chroma_db/ and local_store/)
+2026-09-08 05:39:16,698 — kb_enrichment — INFO — Chroma/Azure unavailable for [Sales] (No module named 'langchain_chroma'); trying local fallback.
+2026-09-08 05:39:16,698 — kb_enrichment — WARNING — No usable store found for subject [Sales] (checked chroma_db/ and local_store/)
+2026-09-08 05:39:16,698 — kb_enrichment — WARNING — No usable store found for subject [user_upload] (checked chroma_db/ and local_store/)
+2026-09-08 05:39:16,698 — kb_enrichment — WARNING — No usable store found for subject [Finance] (checked chroma_db/ and local_store/)
+2026-09-08 05:39:16,698 — kb_enrichment — WARNING — No usable store found for subject [CallTranscripts] (checked chroma_db/ and local_store/)
+2026-09-08 05:39:16,714 — kb_enrichment — INFO — Loaded KB store [DWH] via local_tfidf fallback
+2026-09-08 05:39:16,716 — kb_enrichment — INFO — [KB] project_background: 2 snippets
+2026-09-08 05:39:16,717 — kb_enrichment — INFO — [KB] business_req_technical: 2 snippets
+2026-09-08 05:39:16,717 — kb_enrichment — INFO — ✔ END KB ENRICHMENT
+2026-09-10 08:51:49,460 — kb_enrichment — INFO — ▶ START KB ENRICHMENT
+2026-09-10 08:51:49,463 — kb_enrichment — WARNING — No usable store found for subject [CallTranscripts] (checked chroma_db/ and local_store/)
+2026-09-10 08:51:49,465 — kb_enrichment — WARNING — No usable store found for subject [Finance] (checked chroma_db/ and local_store/)
+2026-09-10 08:51:49,469 — kb_enrichment — WARNING — No usable store found for subject [Marketting] (checked chroma_db/ and local_store/)
+2026-09-10 08:51:53,928 — kb_enrichment — INFO — Loaded KB store [Pharma] via Chroma/Azure OpenAI
+2026-09-10 08:51:53,929 — kb_enrichment — WARNING — No usable store found for subject [Sales] (checked chroma_db/ and local_store/)
+2026-09-10 08:51:53,930 — kb_enrichment — WARNING — No usable store found for subject [user_upload] (checked chroma_db/ and local_store/)
+2026-09-16 12:16:15,516 — kb_enrichment — INFO — ▶ START KB ENRICHMENT
+2026-09-16 12:16:15,518 — kb_enrichment — WARNING — No usable store found for subject [CallTranscripts] (checked chroma_db/ and local_store/)
+2026-09-16 12:16:15,519 — kb_enrichment — WARNING — No usable store found for subject [Finance] (checked chroma_db/ and local_store/)
+2026-09-16 12:16:15,520 — kb_enrichment — WARNING — No usable store found for subject [Marketting] (checked chroma_db/ and local_store/)
+2026-09-16 12:16:16,634 — kb_enrichment — INFO — Loaded KB store [Pharma] via Chroma/Azure OpenAI
+2026-09-16 12:16:16,635 — kb_enrichment — WARNING — No usable store found for subject [Sales] (checked chroma_db/ and local_store/)
+2026-09-16 12:16:16,636 — kb_enrichment — WARNING — No usable store found for subject [user_upload] (checked chroma_db/ and local_store/)
+2026-09-25 11:20:40,743 — kb_enrichment — INFO — ▶ START KB ENRICHMENT
+2026-09-25 11:20:40,745 — kb_enrichment — WARNING — No usable store found for subject [CallTranscripts] (checked chroma_db/ and local_store/)
+2026-09-25 11:20:40,745 — kb_enrichment — WARNING — No usable store found for subject [Finance] (checked chroma_db/ and local_store/)
+2026-09-25 11:20:40,746 — kb_enrichment — WARNING — No usable store found for subject [Marketting] (checked chroma_db/ and local_store/)
+2026-09-25 11:20:42,654 — kb_enrichment — INFO — Loaded KB store [Pharma] via Chroma/Azure OpenAI
+2026-09-25 11:20:42,654 — kb_enrichment — WARNING — No usable store found for subject [Sales] (checked chroma_db/ and local_store/)
+2026-09-25 11:20:42,655 — kb_enrichment — WARNING — No usable store found for subject [user_upload] (checked chroma_db/ and local_store/)
+2026-09-26 11:53:44,367 — kb_enrichment — INFO — ▶ START KB ENRICHMENT
+2026-09-26 11:53:44,368 — kb_enrichment — WARNING — No usable store found for subject [CallTranscripts] (checked chroma_db/ and local_store/)
+2026-09-26 11:53:44,368 — kb_enrichment — WARNING — No usable store found for subject [Finance] (checked chroma_db/ and local_store/)
+2026-09-26 11:53:44,369 — kb_enrichment — WARNING — No usable store found for subject [Marketting] (checked chroma_db/ and local_store/)
+2026-09-26 11:53:46,584 — kb_enrichment — INFO — Loaded KB store [Pharma] via Chroma/Azure OpenAI
+2026-09-26 11:53:46,584 — kb_enrichment — WARNING — No usable store found for subject [Sales] (checked chroma_db/ and local_store/)
+2026-09-26 11:53:46,585 — kb_enrichment — WARNING — No usable store found for subject [user_upload] (checked chroma_db/ and local_store/)
+2026-09-26 11:58:16,213 — kb_enrichment — INFO — ▶ START KB ENRICHMENT
+2026-09-26 11:58:16,214 — kb_enrichment — WARNING — No usable store found for subject [CallTranscripts] (checked chroma_db/ and local_store/)
+2026-09-26 11:58:16,215 — kb_enrichment — WARNING — No usable store found for subject [Finance] (checked chroma_db/ and local_store/)
+2026-09-26 11:58:16,216 — kb_enrichment — WARNING — No usable store found for subject [Marketting] (checked chroma_db/ and local_store/)
+2026-09-26 11:58:19,044 — kb_enrichment — INFO — Loaded KB store [Pharma] via Chroma/Azure OpenAI
+2026-09-26 11:58:19,045 — kb_enrichment — WARNING — No usable store found for subject [Sales] (checked chroma_db/ and local_store/)
+2026-09-26 11:58:19,046 — kb_enrichment — WARNING — No usable store found for subject [user_upload] (checked chroma_db/ and local_store/)

@@ -1,0 +1,48 @@
+{
+  "subject_areas": [
+    "ClinicalOperations",
+    "Manufacturing",
+    "RegulatoryAffairs",
+    "Pharmacovigilance",
+    "QualityAssurance",
+    "SupplyChain"
+  ],
+  "document_types": [
+    "URS",
+    "FRS",
+    "BRD",
+    "SOP",
+    "Technical",
+    "DataDictionary",
+    "KPIReference",
+    "Image"
+  ],
+  "projects": [
+    "DWH Clinical Operations Analytics",
+    "DWH Manufacturing Quality Analytics",
+    "DWH Regulatory Submissions Tracking",
+    "DWH Pharmacovigilance Safety Analytics",
+    "DWH Quality Management Analytics",
+    "DWH Cold-Chain Supply Visibility"
+  ],
+  "counts_generated": {
+    "URS": 700,
+    "FRS": 800,
+    "BRD": 500,
+    "SOP": 500,
+    "Technical": 400,
+    "DataDictionary": 600,
+    "KPIReference": 500,
+    "Image": 1000
+  },
+  "counts_full_scale_target": {
+    "URS": 700,
+    "FRS": 800,
+    "BRD": 500,
+    "SOP": 500,
+    "Technical": 400,
+    "DataDictionary": 600,
+    "KPIReference": 500,
+    "Image": 1000
+  }
+}

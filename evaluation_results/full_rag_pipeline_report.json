@@ -1,0 +1,46 @@
+[
+  {
+    "configuration": "Baseline (128-token, no rerank)",
+    "retrieval_recall": 0.1308,
+    "ndcg": 0.0675,
+    "context_relevance": 0.7732,
+    "answer_correctness": 0.2086,
+    "faithfulness": 0.9696,
+    "n_answered_ok": 65,
+    "n_rejected_or_generation_failed": 45,
+    "abstention_recall_on_unanswerable": 0.8
+  },
+  {
+    "configuration": "Alternative chunking (64-token, no rerank)",
+    "retrieval_recall": 0.0852,
+    "ndcg": 0.039,
+    "context_relevance": 0.661,
+    "answer_correctness": 0.2604,
+    "faithfulness": 0.9513,
+    "n_answered_ok": 88,
+    "n_rejected_or_generation_failed": 22,
+    "abstention_recall_on_unanswerable": 0.4
+  },
+  {
+    "configuration": "+ Reranker (128-token, reranked)",
+    "retrieval_recall": 0.0538,
+    "ndcg": 0.0395,
+    "context_relevance": 0.7485,
+    "answer_correctness": 0.207,
+    "faithfulness": 0.9687,
+    "n_answered_ok": 65,
+    "n_rejected_or_generation_failed": 45,
+    "abstention_recall_on_unanswerable": 0.8
+  },
+  {
+    "configuration": "Final (128-token, no rerank -- best on this run)",
+    "retrieval_recall": 0.1308,
+    "ndcg": 0.0675,
+    "context_relevance": 0.7732,
+    "answer_correctness": 0.2086,
+    "faithfulness": 0.9696,
+    "n_answered_ok": 65,
+    "n_rejected_or_generation_failed": 45,
+    "abstention_recall_on_unanswerable": 0.8
+  }
+]

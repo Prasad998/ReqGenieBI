@@ -1,0 +1,13 @@
+Workshop Transcript - DWH Sales Analytics Modernization (Sample)
+
+Facilitator: Let's walk through the requirements for the new sales data warehouse feed.
+Business Stakeholder: We need FACT_SALES_ORDER loaded from Salesforce CRM into the warehouse
+so we can report on Gross Revenue and Average Deal Size daily.
+Data Architect: We'll use a nightly batch load with SCD Type 2 on DIM_CUSTOMER to preserve
+history of address and segment changes.
+Business Stakeholder: What happens if a load fails?
+Data Architect: Failed loads are retried up to three times before escalating to the on-call
+Data Engineer per the standard operating procedure.
+Business Stakeholder: We also need a data dictionary for the sales fact and dimension tables
+so the BI team knows what each field means.
+Facilitator: Let's capture that as an out-of-scope item for phase 1 and revisit in phase 2.

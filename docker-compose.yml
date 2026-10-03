@@ -1,0 +1,79 @@
+# docker-compose.yml
+# ------------------
+# NOT RUN in any sandbox this project has touched (no Docker daemon
+# reachable, no network to pull images). Written and reviewed, not
+# executed. In your real environment:
+#
+#   docker compose up -d                    # backend + postgres + redis
+#   docker compose --profile kafka up -d    # + kafka/zookeeper for services/streaming/
+#
+# CHANGE LOG: added `timescaledb` (Postgres + pgvector + pgvectorscale,
+# via the timescale/timescaledb-ha image which ships both extensions
+# pre-built -- no manual compilation needed) as the new primary vector
+# store, per the decision to move off Chroma. `redis` and the optional
+# `kafka`/`zookeeper` profile are unchanged from before.
+
+version: "3.9"
+
+services:
+  backend:
+    build: ./backend
+    ports:
+      - "8000:8000"
+    env_file:
+      - ./backend/.env
+    environment:
+      - POSTGRES_DSN=postgresql://postgres:password@timescaledb:5432/postgres
+      - REDIS_URL=redis://redis:6379/0
+      - KAFKA_BOOTSTRAP_SERVERS=kafka:9092
+    depends_on:
+      - timescaledb
+      - redis
+    volumes:
+      - ./backend/app/requirement_genie_bi/knowledge_base:/app/app/requirement_genie_bi/knowledge_base
+
+  # Postgres + pgvector + pgvectorscale (StreamingDiskANN index). Replaces
+  # ChromaDB as the primary vector store -- see
+  # services/embeddings/pgvector_store.py for why, and store_factory.py
+  # for the fallback chain if this isn't reachable (falls back to Chroma,
+  # then Sentence-Transformers+FAISS, then the local dependency-free store).
+  timescaledb:
+    image: timescale/timescaledb-ha:pg16
+    container_name: timescaledb
+    environment:
+      - POSTGRES_DB=postgres
+      - POSTGRES_PASSWORD=password
+    ports:
+      - "5432:5432"
+    volumes:
+      - timescaledb_data:/var/lib/postgresql/data
+    restart: unless-stopped
+
+  redis:
+    image: redis:7-alpine
+    ports:
+      - "6379:6379"
+
+  # Optional -- only needed to exercise services/streaming/kafka_ingestion.py.
+  # `docker compose --profile kafka up -d` to include these.
+  zookeeper:
+    image: confluentinc/cp-zookeeper:7.6.0
+    profiles: ["kafka"]
+    environment:
+      ZOOKEEPER_CLIENT_PORT: 2181
+
+  kafka:
+    image: confluentinc/cp-kafka:7.6.0
+    profiles: ["kafka"]
+    depends_on:
+      - zookeeper
+    ports:
+      - "9092:9092"
+    environment:
+      KAFKA_BROKER_ID: 1
+      KAFKA_ZOOKEEPER_CONNECT: zookeeper:2181
+      KAFKA_ADVERTISED_LISTENERS: PLAINTEXT://kafka:9092
+      KAFKA_OFFSETS_TOPIC_REPLICATION_FACTOR: 1
+
+volumes:
+  timescaledb_data:

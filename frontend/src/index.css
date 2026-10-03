@@ -1,0 +1,70 @@
+/* src/index.css - Tailwind entry */
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Add any minimal global tokens here */
+:root {
+  --accent: #0297EE;
+  --card-border: rgba(8,120,255,0.08);
+  --muted: #97a6b3;
+  --card-radius: 14px;
+}
+
+/* Basic reset + body */
+html, body, #root { height: 100%; }
+body {
+  margin: 0;
+  font-family: 'Montserrat', system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  background-image: url('./assets/bgimage.png');
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+/* small helpers */
+.rounded-2xl { border-radius: 16px; }
+
+/* ---------------------------------------
+   BRD Preview Page Enhancements
+----------------------------------------*/
+
+/* Title styling helper */
+.section-title {
+  @apply text-xl font-bold mb-3 text-gray-800;
+}
+
+/* DOCX HTML preview formatting */
+.prose p {
+  margin-bottom: 0.6rem !important;
+  line-height: 1.5 !important;
+}
+
+.prose h1, .prose h2, .prose h3 {
+  margin-top: 1rem !important;
+  margin-bottom: 0.5rem !important;
+  font-weight: 600 !important;
+}
+
+/* Ensure lists in DOCX preview look clean */
+.prose ul {
+  list-style-type: disc;
+  margin-left: 1.2rem;
+}
+
+.prose li {
+  margin-bottom: 0.4rem;
+}
+
+/* Scrollbar improvements for preview window */
+.brd-scroll::-webkit-scrollbar {
+  width: 8px;
+}
+.brd-scroll::-webkit-scrollbar-thumb {
+  background: #cbd5e1; /* Slate-300 */
+  border-radius: 8px;
+}
+.brd-scroll::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8; /* Slate-400 */
+}

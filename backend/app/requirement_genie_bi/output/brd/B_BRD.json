@@ -1,0 +1,822 @@
+{
+  "generated_on": "2026-09-26T06:28:19Z",
+  "project_info": {
+    "client_name": "a",
+    "project_name": "b",
+    "domain": "Sales",
+    "version_history": [
+      {
+        "version": "1.0",
+        "date": "26-09-2026",
+        "author": "Prasad Chaudhari",
+        "revision_notes": "First Draft",
+        "reviewed_by": "Prasad Chaudhari",
+        "approved_by": "--"
+      }
+    ]
+  },
+  "project_background": {
+    "type": "paragraphs",
+    "content": [
+      "Current business performance monitoring and market research processes are characterized by extensive manual effort, fragmented data sources, and inconsistent data structures across countries and therapeutic areas. Market research reports and performance reviews rely on static slide presentations distributed via email, limiting the ability of leadership and operational teams to filter, drill down, or adjust views in real time. The large volume of slide-based reports, Excel-based validations, and non-automated data optimization activities create delays, reduce responsiveness to marketing and operational needs, and constrain visibility into business-linked data outcomes. Contributors of market research data lack transparency on how their models are used and whether changes are being correctly applied, further impacting confidence and consistency in decision-making.",
+      "The BOS Global Insight solution is positioned to provide wide and comprehensive monitoring of corporate marketing data, enabling clear vision on target production areas and control over business and manufacturing processes. It is intended to support the business in becoming more flexible and data savvy, using data for all business decisions, and managing data as an asset. The solution is expected to leverage data and in-house analysis to compete and collaborate more effectively, drive business value with data, and increase revenue by monetizing data assets, while ensuring compliance with legal, financial, regulatory, audit, and data security requirements. It will cover representation and monitoring of market research data for Immunology (Dupixent: Asthma, Atopic Dermatitis, Nasal Polyps, Prurigo Nodularis) and Oncology (Multiple Myeloma), using both primary and secondary market research assets and including G10 and Rest of the world wherever applicable.",
+      "Stakeholders explicitly identified include Senior leadership, the market research team, and country-level operations teams, all positioned as business data consumers of the solution. Leadership expects performant views with load times of less than 8 seconds and standardized KPI tiles and layouts across therapeutic areas to ensure alignment and consistent interpretation. The solution’s business value is articulated in terms of enhanced visibility for these stakeholders, improved control over business and manufacturing processes, more effective competition and collaboration, increased revenue through data monetization, and assured compliance with external and internal requirements."
+    ]
+  },
+  "definitions_and_acronyms": {
+    "type": "table",
+    "schema": "acronym_definition",
+    "columns": [
+      "Acronym",
+      "Definition"
+    ],
+    "rows": [
+      [
+        "FDF",
+        "Not specified in transcript."
+      ],
+      [
+        "KPIs",
+        "Key Performance Indicators."
+      ],
+      [
+        "DQ",
+        "Data Quality."
+      ],
+      [
+        "Snowflake",
+        "Cloud-based data platform."
+      ],
+      [
+        "PPT",
+        "PowerPoint."
+      ],
+      [
+        "SKU",
+        "Stock Keeping Unit."
+      ],
+      [
+        "TA",
+        "Therapeutic Area."
+      ],
+      [
+        "NAS",
+        "Network Attached Storage."
+      ],
+      [
+        "S3",
+        "Amazon Simple Storage Service."
+      ],
+      [
+        "TDQF",
+        "Not specified in transcript."
+      ],
+      [
+        "ETL",
+        "Extract, Transform, Load."
+      ],
+      [
+        "PSA",
+        "Not specified in transcript."
+      ],
+      [
+        "DWH",
+        "Data Warehouse."
+      ],
+      [
+        "BI",
+        "Business Intelligence."
+      ],
+      [
+        "TM1",
+        "Not specified in transcript."
+      ],
+      [
+        "RLS",
+        "Role Level Security."
+      ],
+      [
+        "QA",
+        "Quality Assurance."
+      ],
+      [
+        "SP",
+        "Not specified in transcript."
+      ],
+      [
+        "IBP",
+        "Not specified in transcript."
+      ],
+      [
+        "G10",
+        "Not specified in transcript."
+      ],
+      [
+        "BOS",
+        "Not specified in transcript."
+      ],
+      [
+        "GMID",
+        "Not specified in transcript."
+      ]
+    ]
+  },
+  "project_scope": {
+    "type": "paragraphs",
+    "content": [
+      "The project scope is described as representing and monitoring market research data for the brands and indications explicitly listed, including Immunology with Dupixent for Asthma, Atopic Dermatitis, Nasal Polyps, and Prurigo Nodularis, and Oncology for Multiple Myeloma, using metric categories for analysis and monitoring based on both primary and secondary market research assets, and including market research data for G10 and Rest of the world wherever applicable."
+    ]
+  },
+  "in_scope": {
+    "type": "bullets",
+    "intro": "The following items are considered in scope for the project:",
+    "items": [
+      "Ex-factory volume actual",
+      "Ex-factory volume target",
+      "Ex-factory volume actual growth",
+      "Ex-factory volume actual vs target",
+      "Net sales actual",
+      "Net sales target",
+      "Net sales actual growth",
+      "Net sales actual vs target",
+      "Price-volume price growth",
+      "Price-volume price vs target",
+      "Price-volume volume growth",
+      "Price-volume volume vs target",
+      "Device contribution PFS vs Auto-injector for Immunology",
+      "Ex-factory volume by SKU",
+      "Indication filter",
+      "Region/Country filter",
+      "Target filter",
+      "Time Period filter",
+      "Role level security on all 4 dashboards",
+      "Country-level role level security for Oncology",
+      "Drilldowns within Power BI capabilities",
+      "Use of bookmarks for navigation",
+      "Export to PDF using native export",
+      "Mobile layout for dashboards",
+      "GMID to Product Name mapping stored in dimension table V_DIM_GBL_PRODUCT_GMID",
+      "Region-level hierarchy in V_DIM_GBL_ATT_GEO",
+      "Time-period filter supporting Monthly",
+      "Time-period filter supporting Quarterly",
+      "Time-period filter supporting Yearly",
+      "Disabling selection of future time periods"
+    ]
+  },
+  "out_of_scope": {
+    "type": "bullets",
+    "intro": "The following items are explicitly stated as out of scope for this phase of the project:",
+    "items": [
+      "TDQF testing out of scope",
+      "Excel→CSV conversion out of scope",
+      "Upstream systems out of scope",
+      "Phase 1 items out of scope",
+      "Legacy dashboards only reconciled if they exist"
+    ]
+  },
+  "data_sets_and_other_inputs": null,
+  "business_rules_specification": {
+    "type": "table",
+    "schema": "bi_business_rules",
+    "columns": [
+      "Requirement Number",
+      "Business Domain / Subject Area",
+      "Dashboard Name / Report Name",
+      "Business Objective",
+      "KPI / Metric Name",
+      "KPI Definition"
+    ],
+    "rows": [
+      [
+        "BR 1.1",
+        "Immunology",
+        "Dashboard 1",
+        "Enable the business to become more flexible and data savvy and use data for all business decisions",
+        "Ex-factory volume actual",
+        "Actual ex-factory volume for Immunology"
+      ],
+      [
+        "BR 1.2",
+        "Immunology",
+        "Dashboard 1",
+        "Enable the business to become more flexible and data savvy and use data for all business decisions",
+        "Ex-factory volume target",
+        "Target ex-factory volume for Immunology"
+      ],
+      [
+        "BR 1.3",
+        "Immunology",
+        "Dashboard 1",
+        "Enable the business to become more flexible and data savvy and use data for all business decisions",
+        "Ex-factory volume actual growth",
+        "Growth of actual ex-factory volume for Immunology"
+      ],
+      [
+        "BR 1.4",
+        "Immunology",
+        "Dashboard 1",
+        "Enable the business to become more flexible and data savvy and use data for all business decisions",
+        "Ex-factory volume actual vs target",
+        "Comparison of actual ex-factory volume versus target for Immunology"
+      ],
+      [
+        "BR 1.5",
+        "Immunology",
+        "Dashboard 1",
+        "Enable the business to become more flexible and data savvy and use data for all business decisions",
+        "Net sales actual",
+        "Actual net sales for Immunology"
+      ],
+      [
+        "BR 1.6",
+        "Immunology",
+        "Dashboard 1",
+        "Enable the business to become more flexible and data savvy and use data for all business decisions",
+        "Net sales target",
+        "Target net sales for Immunology"
+      ],
+      [
+        "BR 1.7",
+        "Immunology",
+        "Dashboard 1",
+        "Enable the business to become more flexible and data savvy and use data for all business decisions",
+        "Net sales actual growth",
+        "Growth of actual net sales for Immunology"
+      ],
+      [
+        "BR 1.8",
+        "Immunology",
+        "Dashboard 1",
+        "Enable the business to become more flexible and data savvy and use data for all business decisions",
+        "Net sales actual vs target",
+        "Comparison of actual net sales versus target for Immunology"
+      ],
+      [
+        "BR 1.9",
+        "Immunology",
+        "Dashboard 1",
+        "Enable the business to become more flexible and data savvy and use data for all business decisions",
+        "Price-volume price growth",
+        "Growth in price component within price-volume metrics for Immunology"
+      ],
+      [
+        "BR 1.10",
+        "Immunology",
+        "Dashboard 1",
+        "Enable the business to become more flexible and data savvy and use data for all business decisions",
+        "Price-volume price vs target",
+        "Comparison of price component versus target within price-volume metrics for Immunology"
+      ],
+      [
+        "BR 1.11",
+        "Immunology",
+        "Dashboard 1",
+        "Enable the business to become more flexible and data savvy and use data for all business decisions",
+        "Price-volume volume growth",
+        "Growth in volume component within price-volume metrics for Immunology"
+      ],
+      [
+        "BR 1.12",
+        "Immunology",
+        "Dashboard 1",
+        "Enable the business to become more flexible and data savvy and use data for all business decisions",
+        "Price-volume volume vs target",
+        "Comparison of volume component versus target within price-volume metrics for Immunology"
+      ],
+      [
+        "BR 1.13",
+        "Immunology",
+        "Dashboard 1",
+        "Enable the business to become more flexible and data savvy and use data for all business decisions",
+        "Device contribution PFS vs Auto-injector",
+        "Contribution of devices comparing PFS versus Auto-injector for Immunology"
+      ],
+      [
+        "BR 1.14",
+        "Immunology",
+        "Dashboard 1",
+        "Enable the business to become more flexible and data savvy and use data for all business decisions",
+        "Ex-factory volume by SKU",
+        "Ex-factory volume broken down by SKU for Immunology"
+      ],
+      [
+        "BR 1.15",
+        "Oncology",
+        "Dashboard 2",
+        "Enable the business to become more flexible and data savvy and use data for all business decisions",
+        "Ex-factory volume",
+        "Ex-factory volume for Oncology"
+      ],
+      [
+        "BR 1.16",
+        "Oncology",
+        "Dashboard 2",
+        "Enable the business to become more flexible and data savvy and use data for all business decisions",
+        "Net sales",
+        "Net sales for Oncology"
+      ],
+      [
+        "BR 1.17",
+        "Oncology",
+        "Dashboard 2",
+        "Enable the business to become more flexible and data savvy and use data for all business decisions",
+        "Price-volume metrics",
+        "Price-volume related metrics including growth for Oncology"
+      ],
+      [
+        "BR 1.18",
+        "Oncology",
+        "Dashboard 2",
+        "Enable the business to become more flexible and data savvy and use data for all business decisions",
+        "Growth KPIs",
+        "Growth-related KPIs for Oncology"
+      ],
+      [
+        "BR 1.19",
+        "Immunology",
+        "Dashboard 1",
+        "Enable the business to become more flexible and data savvy and use data for all business decisions",
+        "Indication",
+        "Indication attribute used for analysis in Immunology"
+      ],
+      [
+        "BR 1.20",
+        "Immunology",
+        "Dashboard 1",
+        "Enable the business to become more flexible and data savvy and use data for all business decisions",
+        "Region/Country",
+        "Region and country attribute used for analysis in Immunology"
+      ],
+      [
+        "BR 1.21",
+        "Immunology",
+        "Dashboard 1",
+        "Enable the business to become more flexible and data savvy and use data for all business decisions",
+        "Target",
+        "Target attribute used for analysis in Immunology"
+      ],
+      [
+        "BR 1.22",
+        "Immunology",
+        "Dashboard 1",
+        "Enable the business to become more flexible and data savvy and use data for all business decisions",
+        "Time Period",
+        "Time period attribute used for analysis in Immunology"
+      ],
+      [
+        "BR 1.23",
+        "Oncology",
+        "Dashboard 2",
+        "Enable the business to become more flexible and data savvy and use data for all business decisions",
+        "Time Period",
+        "Time period attribute used for analysis in Oncology"
+      ],
+      [
+        "BR 1.24",
+        "Immunology",
+        "Dashboard 1",
+        "Enable the business to become more flexible and data savvy and use data for all business decisions",
+        "Device contribution visualization",
+        "Visualization of device contribution using stacked bar with percentages and mini pie icon for Immunology"
+      ],
+      [
+        "BR 1.25",
+        "Immunology",
+        "Dashboard 1",
+        "Enable the business to become more flexible and data savvy and use data for all business decisions",
+        "Ex-factory volume variance tooltip",
+        "Tooltip providing dual interpretation of variance for ex-factory volume actual vs target for Immunology"
+      ],
+      [
+        "BR 1.26",
+        "Oncology",
+        "Dashboard 2",
+        "Enable the business to become more flexible and data savvy and use data for all business decisions",
+        "Net sales actual vs target SP cycle",
+        "Comparison of actual versus target net sales using SP cycle for Oncology"
+      ],
+      [
+        "BR 1.27",
+        "Immunology",
+        "Dashboard 1",
+        "Enable the business to become more flexible and data savvy and use data for all business decisions",
+        "Net sales actual vs target IBP",
+        "Comparison of actual versus target net sales using IBP for Immunology"
+      ],
+      [
+        "BR 1.28",
+        "Cross-TA Market Research",
+        "Dashboard 3",
+        "Enable the business to become more flexible and data savvy and use data for all business decisions",
+        "Market research data coverage G10",
+        "Market research data coverage for G10 markets"
+      ],
+      [
+        "BR 1.29",
+        "Cross-TA Market Research",
+        "Dashboard 3",
+        "Enable the business to become more flexible and data savvy and use data for all business decisions",
+        "Market research data coverage Rest of world",
+        "Market research data coverage for Rest of the world wherever applicable"
+      ],
+      [
+        "BR 1.30",
+        "Immunology",
+        "Dashboard 1",
+        "Enable the business to become more flexible and data savvy and use data for all business decisions",
+        "Dupixent brand monitoring",
+        "Monitoring of market research data for Dupixent brand in Immunology"
+      ],
+      [
+        "BR 1.31",
+        "Immunology",
+        "Dashboard 1",
+        "Enable the business to become more flexible and data savvy and use data for all business decisions",
+        "Asthma indication monitoring",
+        "Monitoring of market research data for Asthma indication in Immunology"
+      ],
+      [
+        "BR 1.32",
+        "Immunology",
+        "Dashboard 1",
+        "Enable the business to become more flexible and data savvy and use data for all business decisions",
+        "Atopic Dermatitis indication monitoring",
+        "Monitoring of market research data for Atopic Dermatitis indication in Immunology"
+      ],
+      [
+        "BR 1.33",
+        "Immunology",
+        "Dashboard 1",
+        "Enable the business to become more flexible and data savvy and use data for all business decisions",
+        "Nasal Polyps indication monitoring",
+        "Monitoring of market research data for Nasal Polyps indication in Immunology"
+      ],
+      [
+        "BR 1.34",
+        "Immunology",
+        "Dashboard 1",
+        "Enable the business to become more flexible and data savvy and use data for all business decisions",
+        "Prurigo Nodularis indication monitoring",
+        "Monitoring of market research data for Prurigo Nodularis indication in Immunology"
+      ],
+      [
+        "BR 1.35",
+        "Oncology",
+        "Dashboard 2",
+        "Enable the business to become more flexible and data savvy and use data for all business decisions",
+        "Multiple Myeloma indication monitoring",
+        "Monitoring of market research data for Multiple Myeloma indication in Oncology"
+      ],
+      [
+        "BR 1.36",
+        "Cross-TA Product Mapping",
+        "Dashboard 3",
+        "Enable the business to become more flexible and data savvy and use data for all business decisions",
+        "GMID to Product Name mapping",
+        "Mapping between GMID product codes and commercial product names"
+      ],
+      [
+        "BR 1.37",
+        "Cross-TA Geography",
+        "Dashboard 3",
+        "Enable the business to become more flexible and data savvy and use data for all business decisions",
+        "Region-Country-Market hierarchy",
+        "Region to country to market hierarchy for both therapeutic areas"
+      ],
+      [
+        "BR 1.38",
+        "Oncology Geography",
+        "Dashboard 2",
+        "Enable the business to become more flexible and data savvy and use data for all business decisions",
+        "Oncology merged markets note",
+        "Note that some Oncology markets are merged and have fewer geo levels"
+      ],
+      [
+        "BR 1.39",
+        "Immunology Geography",
+        "Dashboard 1",
+        "Enable the business to become more flexible and data savvy and use data for all business decisions",
+        "Immunology market coverage",
+        "Market coverage for Immunology as G10 plus rest of world"
+      ],
+      [
+        "BR 1.40",
+        "Oncology Geography",
+        "Dashboard 2",
+        "Enable the business to become more flexible and data savvy and use data for all business decisions",
+        "Oncology market coverage",
+        "Market coverage for Oncology as G10 plus selective countries"
+      ]
+    ]
+  },
+  "business_req_detailed_functionality": {
+    "type": "table",
+    "schema": "detailed_functionality",
+    "columns": [
+      "User Story",
+      "Business Rules / Transformation",
+      "KPIs",
+      "Acceptance Criteria"
+    ],
+    "rows": [
+      [
+        "As a business user, I want to view ex-factory volume actual and target, so that I can monitor performance against plan for Immunology.",
+        "Ex-factory volume is displayed as actual versus target values for Immunology.",
+        "Ex-factory volume actual; Ex-factory volume target",
+        "Not specified."
+      ],
+      [
+        "As a business user, I want to analyze ex-factory volume actual growth, so that I can understand growth trends in Immunology.",
+        "Ex-factory volume actual growth is calculated based on actual ex-factory volume over time for Immunology.",
+        "Ex-factory volume actual growth",
+        "Not specified."
+      ],
+      [
+        "As a business user, I want to view ex-factory volume actual vs target, so that I can see variance between performance and plan in Immunology.",
+        "Ex-factory volume actual vs target variance is represented as percentage; absolute units may be shown via tooltip for some markets.",
+        "Ex-factory volume actual; Ex-factory volume target; Ex-factory volume actual vs target",
+        "Not specified."
+      ],
+      [
+        "As a business user, I want to view net sales actual and target, so that I can monitor sales performance against plan for Immunology.",
+        "Net sales are displayed as actual versus target values for Immunology.",
+        "Net sales actual; Net sales target",
+        "Not specified."
+      ],
+      [
+        "As a business user, I want to analyze net sales actual growth, so that I can understand sales growth trends in Immunology.",
+        "Net sales actual growth is calculated based on actual net sales over time for Immunology.",
+        "Net sales actual growth",
+        "Not specified."
+      ],
+      [
+        "As a business user, I want to view net sales actual vs target, so that I can see variance between sales performance and plan in Immunology.",
+        "Net sales actual vs target variance is displayed for Immunology; Oncology net sales actual vs target must use SP cycle, Immunology uses IBP by default.",
+        "Net sales actual; Net sales target; Net sales actual vs target",
+        "Not specified."
+      ],
+      [
+        "As a business user, I want to analyze price-volume metrics including price growth and price vs target, so that I can understand price contribution to performance.",
+        "Price-volume metrics include price growth and price vs target; these are displayed as separate KPIs.",
+        "Price growth; Price vs target",
+        "Not specified."
+      ],
+      [
+        "As a business user, I want to analyze volume metrics including volume growth and volume vs target, so that I can understand volume contribution to performance.",
+        "Volume metrics include volume growth and volume vs target; these are displayed as separate KPIs.",
+        "Volume growth; Volume vs target",
+        "Not specified."
+      ],
+      [
+        "As a business user, I want to view device contribution PFS vs Auto-injector, so that I can understand device mix within Immunology.",
+        "Device contribution PFS vs Auto-injector is shown as a stacked bar with percentages for Immunology; visualization is separate from other views.",
+        "Device contribution PFS; Device contribution Auto-injector",
+        "Not specified."
+      ],
+      [
+        "As a business user, I want to analyze ex-factory volume by SKU, so that I can perform deep-dive analysis at SKU level.",
+        "Ex-factory volume by SKU is available with SKU-level filters only on deep-dive screens, not on all screens.",
+        "Ex-factory volume by SKU",
+        "Not specified."
+      ],
+      [
+        "As a business user, I want to filter KPIs by Indication, Region/Country, Target, and Time Period, so that I can slice Immunology performance by relevant business dimensions.",
+        "Filters include Indication, Region/Country, Target, and Time Period; time-period filter must support Monthly, Quarterly, Yearly; future periods must be disabled to prevent selection of future dates.",
+        "Ex-factory volume; Net sales; Price growth; Price vs target; Volume growth; Volume vs target; Device contribution PFS; Device contribution Auto-injector; Ex-factory volume by SKU",
+        "Not specified."
+      ],
+      [
+        "As a business user, I want to have similar KPIs for Oncology including ex-factory, sales, price-volume, and growth, so that I can monitor Oncology performance consistently with Immunology.",
+        "Oncology has approximately 10 KPIs with structure similar to Immunology (ex-factory, sales, price-volume, growth); product hierarchy differs for Oncology; net sales actual vs target for Oncology must use SP cycle.",
+        "Ex-factory volume; Net sales; Price growth; Price vs target; Volume growth; Volume vs target; Net sales actual vs target",
+        "Not specified."
+      ]
+    ]
+  },
+  "business_req_workflows_roles": {
+    "type": "paragraphs",
+    "content": [
+      "Not specified in transcript."
+    ]
+  },
+  "business_req_look_and_feel": {
+    "type": "paragraphs",
+    "content": [
+      "For visuals, you want corporate palette, Sanofi blue, teal, grey etc.?",
+      "Yes, and no custom fonts please.",
+      "Also KPI tiles need to use the same position across screens.",
+      "We’ll follow a template structure.",
+      "Also, color-coded flows need to be retained in architecture diagrams.",
+      "Just checking, are we allowed to use bookmarks for navigation?",
+      "Yes, bookmarks are fine.",
+      "But no custom javascript visuals.",
+      "And please make sure mobile layout works.",
+      "Also, device contribution KPI, do we show pie chart or stacked bar?",
+      "Pie chart looks cleaner.",
+      "But pie charts aren’t good for comparisons over time.",
+      "We can use stacked bar with percentages and a mini pie icon.",
+      "Capturing as stacked bar."
+    ]
+  },
+  "business_req_technical": {
+    "type": "bullets",
+    "intro": null,
+    "items": [
+      "Snowflake will be the primary FDF source.",
+      "Snowflake share is the preferred mechanism for Finance data.",
+      "FDF will share views, not raw tables.",
+      "DIM_GMID is the only ad-hoc file.",
+      "V_DIM_GBL_PRODUCT_GMID view will store GMID to Product Name mapping.",
+      "V_DIM_GBL_PRODUCT_GMID view covers both Immunology and Oncology, with Oncology having some irrelevant rows that BI needs to filter.",
+      "Region-level hierarchy for both TAs is provided by V_DIM_GBL_ATT_GEO.",
+      "Oncology has fewer geo levels than Immunology.",
+      "Immunology market coverage is G10 plus rest of world.",
+      "Oncology market coverage is G10 plus selective countries.",
+      "NAS folder will receive internal files as Step 1 in the architecture.",
+      "A listener will trigger processing as Step 2 in the architecture.",
+      "S3 buckets will be used as Step 3 in the architecture.",
+      "TDQF will be used as Step 4 in the architecture.",
+      "Snowflake share will be used as Step 5 in the architecture.",
+      "An ETL Layer will be used as Step 6 in the architecture.",
+      "Staging will be used as Step 7 in the architecture.",
+      "PSA will be used as Step 8 in the architecture.",
+      "Metadata ingestion will be Step 9 in the architecture.",
+      "DWH will be Step 10 in the architecture.",
+      "Data Mart will be Step 11 in the architecture.",
+      "BI extracts will be Step 12 in the architecture.",
+      "Metadata will be stored through Informatica jobs.",
+      "Control-M scheduling will be used in Phase 2.",
+      "Color-coded flows need to be retained in architecture diagrams.",
+      "Bookmarks are allowed for navigation.",
+      "Custom javascript visuals are not allowed.",
+      "Role level security is required for all four dashboards.",
+      "RLS mappings will come from TM1.",
+      "Tables needed for RLS are managerial view, product, scope, and users.",
+      "For Oncology, country-level RLS is sufficient.",
+      "Drilldowns are in scope within Power BI capabilities.",
+      "Export to PDF is required using only native export.",
+      "GMID to Product Name mapping will be stored in a dimension table.",
+      "Time-period filter must support Monthly, Quarterly, and Yearly.",
+      "Future time periods must be disabled in the time-period filter.",
+      "RLS will use user–group mapping from the TM1 security model.",
+      "No individual user-level overrides are required, only group-level access."
+    ]
+  },
+  "business_req_non_functional": {
+    "type": "bullets",
+    "intro": null,
+    "items": [
+      "Leadership expects less than 8 seconds per view.",
+      "Not specified in transcript."
+    ]
+  },
+  "business_req_slas": {
+    "type": "bullets",
+    "intro": null,
+    "items": [
+      "Leadership expects less than 8 seconds per view."
+    ]
+  },
+  "business_req_privacy_security": {
+    "type": "bullets",
+    "intro": null,
+    "items": [
+      "Comply with legal, financial, regulatory, audit and data security requirements.",
+      "All 4 dashboards need RLS, role level security.",
+      "Mappings for RLS come from TM1.",
+      "Tables needed for RLS: managerial view, product, scope, users.",
+      "For Oncology, country-level RLS is enough.",
+      "No individual overrides, only group-level access.",
+      "RLS will use user–group mapping from TM1 security model."
+    ]
+  },
+  "business_req_end_user_info": {
+    "type": "paragraphs",
+    "content": [
+      "Across all business data consumers, including Senior leadership, market research team and country level OPS teams, wide and comprehensive monitoring of corporate marketing data allows to have a clear vision upon the target production areas, and to have all business and manufacturing processes under control.",
+      "Leadership expects less than 8 seconds per view."
+    ]
+  },
+  "assumptions": null,
+  "dependencies": {
+    "type": "bullets",
+    "intro": "The following dependencies have been identified for successful delivery of the project:",
+    "items": [
+      "Phase 2 dependency on Control-M scheduling",
+      "Dependency on Snowflake as the primary FDF source",
+      "Dependency on Snowflake share mechanism for Finance data",
+      "Dependency on FDF providing views only (no raw tables)",
+      "Dependency on DIM_GMID as the only ad-hoc file",
+      "Dependency on V_DIM_GBL_PRODUCT_GMID view for GMID to Product Name mapping",
+      "Dependency on V_DIM_GBL_ATT_GEO for region-level hierarchy (region → country → market)",
+      "Dependency on TM1 as the source for RLS mappings and user–group security model",
+      "Dependency on Informatica jobs for metadata storage",
+      "Dependency on NAS folder for receiving internal files (Step 1 in architecture)",
+      "Dependency on listener process to trigger subsequent steps (Step 2 in architecture)",
+      "Dependency on S3 buckets for data storage (Step 3 in architecture)",
+      "Dependency on TDQF in the data flow (Step 4 in architecture), with TDQF testing explicitly out of scope",
+      "Dependency on ETL Layer, staging, PSA, DWH, Data Mart, and BI extracts as per defined architecture steps",
+      "Dependency on quarterly data sharing from FDF, with potential future evaluation of monthly sharing",
+      "Dependency on Power BI capabilities for drilldowns and bookmarks",
+      "Dependency on native Power BI export to PDF",
+      "Dependency on RLS implementation across all 4 dashboards",
+      "Dependency on backend systems for KPI values, data types, and number formatting to be validated against",
+      "Dependency on corporate palette (Sanofi blue, teal, grey) and standard fonts for visuals",
+      "Dependency on KPI catalog to be shared after the session",
+      "Dependency on metadata sheet to be shared after the session",
+      "Dependency on V_DIM_GBL_PRODUCT_GMID view covering both Immunology and Oncology, with BI side filtering irrelevant Oncology rows",
+      "Dependency on time-period filter supporting Monthly, Quarterly, Yearly, even though data is quarterly for now",
+      "Dependency on disabling future periods in time filters to avoid confusion",
+      "Dependency on group-level access only for security (no individual overrides)",
+      "Not specified in transcript for any additional phase or schedule dependencies",
+      "Not specified in transcript for any required external approvals"
+    ]
+  },
+  "constraints": {
+    "type": "bullets",
+    "intro": "The following constraints limit or bound the solution:",
+    "items": [
+      "Leadership expects less than 8 seconds per view.",
+      "Snowflake will be the primary FDF source.",
+      "FDF will share views only, not raw tables.",
+      "Data sharing is quarterly for now.",
+      "DIM_GMID is the only ad-hoc file.",
+      "Metadata will be stored through Informatica jobs.",
+      "Control-M scheduling will be implemented in Phase 2, not in Phase 1.",
+      "Color-coded flows need to be retained in architecture diagrams.",
+      "Bookmarks for navigation are allowed.",
+      "Custom javascript visuals are not allowed.",
+      "All 4 dashboards need role level security.",
+      "For Oncology, country-level role level security is sufficient.",
+      "TDQF testing is out of scope.",
+      "Excel to CSV conversion is out of scope.",
+      "Upstream systems are out of scope.",
+      "Phase 1 items are out of scope.",
+      "Legacy dashboards will only be reconciled if they exist.",
+      "SKU-level filters should be shown only on deep-dive screens.",
+      "Device-level breakdown should be implemented as a separate visual, not a toggle.",
+      "Only native export to PDF is required.",
+      "Mobile layout must work.",
+      "No custom fonts are allowed.",
+      "Corporate palette (Sanofi blue, teal, grey etc.) should be used.",
+      "Time-period filter must support Monthly, Quarterly, and Yearly.",
+      "Future dates must not be selectable in time-period filters.",
+      "No individual user-level overrides are allowed, only group-level access.",
+      "Role level security will use user–group mapping from the TM1 security model."
+    ]
+  },
+  "quality_assurance": {
+    "type": "bullets",
+    "intro": "The following quality assurance expectations must be met to ensure solution accuracy and reliability:",
+    "items": [
+      "All KPI values need to match backend.",
+      "Data types validated.",
+      "Number formatting should match reference standards.",
+      "Trending indicators must be correct.",
+      "TDQF testing out of scope.",
+      "Excel→CSV conversion out of scope.",
+      "Upstream systems out of scope.",
+      "Phase 1 items out of scope.",
+      "Legacy dashboards only reconciled if they exist."
+    ]
+  },
+  "acceptance_testing_plan": {
+    "type": "bullets",
+    "intro": null,
+    "items": [
+      "Not specified in transcript."
+    ]
+  },
+  "key_deliverables_and_layout": {
+    "type": "bullets",
+    "intro": "The following key deliverables and layout expectations have been identified:",
+    "items": [
+      "No central dashboard currently; email is used as a distribution channel for market research outcomes",
+      "PPT decks, slide dumps, and reports from different vendors are current deliverables and are static and don’t allow filtering or drill-down",
+      "Performance reviews require discussions through the PPT presentation with a number of slides",
+      "KPI tiles need to use the same position across screens",
+      "SKU-level filters should be shown only on the deep-dive screen",
+      "Device-level breakdown should be presented as a separate visual, not a toggle",
+      "Bookmarks are allowed for navigation",
+      "All 4 dashboards need RLS",
+      "Mobile layout must work",
+      "Export to PDF is required, but only native export",
+      "Not specified in transcript."
+    ]
+  },
+  "production_calendar_and_maintenance": {
+    "type": "paragraphs",
+    "content": [
+      "Not specified in transcript."
+    ]
+  },
+  "key_slas_or_performance_measures": {
+    "type": "bullets",
+    "intro": "The following service level and performance expectations have been identified:",
+    "items": [
+      "Leadership expects less than 8 seconds per view for dashboard load time.",
+      "Not specified in transcript for data refresh frequency expectations.",
+      "Not specified in transcript for system availability commitments."
+    ]
+  }
+}

@@ -1,0 +1,320 @@
+{
+  "template_path": "C:\\Users\\A8144\\OneDrive - Axtria\\Documents\\GenAIproject\\27-1\\Requirement_genie_bi\\backend\\app\\requirement_genie_bi\\services\\..\\template\\BRD_Template.docx",
+  "accessed_path": "C:\\Users\\A8144\\OneDrive - Axtria\\Documents\\GenAIproject\\27-1\\Requirement_genie_bi\\backend\\app\\requirement_genie_bi\\services\\..\\template\\BRD_Template.docx",
+  "template_name": "BRD_Template.docx",
+  "template_hash": "f34194386a36ce92679ce90a1c997d506978fed8282d94cec2378f3da19011b9",
+  "analyzed_at": "2026-01-29T05:29:11.945044",
+  "headings": [
+    {
+      "index": 42,
+      "level": 1,
+      "text": "DOCUMENT VERSION HISTORY",
+      "normalized": "document_version_history"
+    },
+    {
+      "index": 63,
+      "level": 1,
+      "text": "PROJECT BACKGROUND",
+      "normalized": "project_background"
+    },
+    {
+      "index": 68,
+      "level": 1,
+      "text": "DEFINITIONS AND ACRONYMS",
+      "normalized": "definitions_and_acronyms"
+    },
+    {
+      "index": 73,
+      "level": 1,
+      "text": "PROJECT SCOPE",
+      "normalized": "project_scope"
+    },
+    {
+      "index": 76,
+      "level": 2,
+      "text": "IN SCOPE",
+      "normalized": "in_scope"
+    },
+    {
+      "index": 79,
+      "level": 2,
+      "text": "OUT OF SCOPE",
+      "normalized": "out_of_scope"
+    },
+    {
+      "index": 85,
+      "level": 1,
+      "text": "DATA SETS AND OTHER INPUTS",
+      "normalized": "data_sets_and_other_inputs"
+    },
+    {
+      "index": 91,
+      "level": 1,
+      "text": "BUSINESS RULES SPECIFICATION",
+      "normalized": "business_rules_specification"
+    },
+    {
+      "index": 95,
+      "level": 1,
+      "text": "BUSINESS REQUIREMENTS",
+      "normalized": "business_requirements"
+    },
+    {
+      "index": 101,
+      "level": 2,
+      "text": "DETAILED FUNCTIONALITY",
+      "normalized": "detailed_functionality"
+    },
+    {
+      "index": 106,
+      "level": 2,
+      "text": "WORKFLOWS & USER ROLES",
+      "normalized": "workflows_user_roles"
+    },
+    {
+      "index": 109,
+      "level": 2,
+      "text": "LOOK & FEEL",
+      "normalized": "look_feel"
+    },
+    {
+      "index": 112,
+      "level": 2,
+      "text": "TECHNICAL REQUIREMENTS",
+      "normalized": "technical_requirements"
+    },
+    {
+      "index": 115,
+      "level": 2,
+      "text": "NON-FUNCTIONAL REQUIREMENTS",
+      "normalized": "nonfunctional_requirements"
+    },
+    {
+      "index": 118,
+      "level": 2,
+      "text": "SERVICE LEVEL AGREEMENTS (SLAS)",
+      "normalized": "service_level_agreements_slas"
+    },
+    {
+      "index": 121,
+      "level": 2,
+      "text": "PRIVACY SECURITY",
+      "normalized": "privacy_security"
+    },
+    {
+      "index": 124,
+      "level": 2,
+      "text": "END USER INFORMATION",
+      "normalized": "end_user_information"
+    },
+    {
+      "index": 127,
+      "level": 1,
+      "text": "",
+      "normalized": ""
+    },
+    {
+      "index": 128,
+      "level": 1,
+      "text": "ASSUMPTIONS, DEPENDENCIES & CONSTRAINTS",
+      "normalized": "assumptions_dependencies_constraints"
+    },
+    {
+      "index": 135,
+      "level": 1,
+      "text": "QUALITY ASSURANCE",
+      "normalized": "quality_assurance"
+    },
+    {
+      "index": 139,
+      "level": 2,
+      "text": "ACCEPTANCE TESTING PLAN",
+      "normalized": "acceptance_testing_plan"
+    },
+    {
+      "index": 145,
+      "level": 1,
+      "text": "KEY DELIVERABLES AND THEIR LAYOUT",
+      "normalized": "key_deliverables_and_their_layout"
+    },
+    {
+      "index": 150,
+      "level": 1,
+      "text": "PRODUCTION CALENDAR / Deployment and maintenance",
+      "normalized": "production_calendar_deployment_and_maintenance"
+    },
+    {
+      "index": 155,
+      "level": 1,
+      "text": "KEY SLA\u2019S/ PERFORMANCE MEASURES",
+      "normalized": "key_slas_performance_measures"
+    }
+  ],
+  "sections_ordered": [
+    "document_version_history",
+    "project_background",
+    "definitions_and_acronyms",
+    "project_scope",
+    "in_scope",
+    "out_of_scope",
+    "data_sets_and_other_inputs",
+    "business_rules_specification",
+    "business_requirements",
+    "detailed_functionality",
+    "workflows_user_roles",
+    "look_feel",
+    "technical_requirements",
+    "nonfunctional_requirements",
+    "service_level_agreements_slas",
+    "privacy_security",
+    "end_user_information",
+    "assumptions_dependencies_constraints",
+    "quality_assurance",
+    "acceptance_testing_plan",
+    "key_deliverables_and_their_layout",
+    "production_calendar_deployment_and_maintenance",
+    "key_slas_performance_measures"
+  ],
+  "tables_info": [
+    {
+      "index": 0,
+      "rows": 7,
+      "cols": 6,
+      "header_preview": [
+        "Version No.",
+        "Date",
+        "Author",
+        "Revision Notes",
+        "Reviewed By & Date",
+        "Approved By & Date"
+      ]
+    },
+    {
+      "index": 1,
+      "rows": 13,
+      "cols": 2,
+      "header_preview": [
+        "ACRONYM",
+        "DESCRIPTION"
+      ]
+    },
+    {
+      "index": 2,
+      "rows": 35,
+      "cols": 6,
+      "header_preview": [
+        "Requirement Number",
+        "Business Domain / Subject Area",
+        "Dashboard Name / Report Name",
+        "Business Objective",
+        "KPI / Metric Name",
+        "KPI Definition"
+      ]
+    },
+    {
+      "index": 3,
+      "rows": 7,
+      "cols": 4,
+      "header_preview": [
+        "User Stories",
+        "Business Rules / Transformation",
+        "KPIs",
+        "Acceptance Criteria"
+      ]
+    },
+    {
+      "index": 4,
+      "rows": 1,
+      "cols": 4,
+      "header_preview": [
+        "",
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "index": 5,
+      "rows": 10,
+      "cols": 2,
+      "header_preview": [
+        "CATEGORY",
+        "ASSUMPTIONS"
+      ]
+    },
+    {
+      "index": 6,
+      "rows": 8,
+      "cols": 3,
+      "header_preview": [
+        "CONSTRAINTS",
+        "CONSTRAINTS",
+        "CONSTRAINTS"
+      ]
+    }
+  ],
+  "tables_map": {
+    "approvedbydate|author|date|reviewedbydate|revisionnotes|versionno": {
+      "index": 0,
+      "header_texts": [
+        "Version No.",
+        "Date",
+        "Author",
+        "Revision Notes",
+        "Reviewed By & Date",
+        "Approved By & Date"
+      ]
+    },
+    "acronym|description": {
+      "index": 1,
+      "header_texts": [
+        "ACRONYM",
+        "DESCRIPTION"
+      ]
+    },
+    "businessdomainsubjectarea|businessobjective|dashboardnamereportname|kpidefinition|kpimetricname|requirementnumber": {
+      "index": 2,
+      "header_texts": [
+        "Requirement Number",
+        "Business Domain / Subject Area",
+        "Dashboard Name / Report Name",
+        "Business Objective",
+        "KPI / Metric Name",
+        "KPI Definition"
+      ]
+    },
+    "acceptancecriteria|businessrulestransformation|kpis|userstories": {
+      "index": 3,
+      "header_texts": [
+        "User Stories",
+        "Business Rules / Transformation",
+        "KPIs",
+        "Acceptance Criteria"
+      ]
+    },
+    "table_index_4": {
+      "index": 4,
+      "header_texts": [
+        "",
+        "",
+        "",
+        ""
+      ]
+    },
+    "assumptions|category": {
+      "index": 5,
+      "header_texts": [
+        "CATEGORY",
+        "ASSUMPTIONS"
+      ]
+    },
+    "constraints|constraints|constraints": {
+      "index": 6,
+      "header_texts": [
+        "CONSTRAINTS",
+        "CONSTRAINTS",
+        "CONSTRAINTS"
+      ]
+    }
+  }
+}
